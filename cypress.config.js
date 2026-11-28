@@ -7,7 +7,7 @@ module.exports = {
     allowCypressEnv: false,
     env: {
       // Define multiple base URLs for testing
-      stagingUrl: 'https://istqbdev.cloud',
+      stagingUrl: 'https://staging.istqbdev.cloud',
       productionUrl: 'https://istqb.org'
     },
     setupNodeEvents(on, config) {
