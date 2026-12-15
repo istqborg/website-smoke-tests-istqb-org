@@ -3,3 +3,5 @@ test-results
 playwright-report
 .scan
 .DS_Store
+results.json
+slack-payload.json

@@ -15,7 +15,10 @@ export default defineConfig({
   workers: isCI ? 2 : undefined,
   timeout: 60_000,
   expect: { timeout: 10_000 },
-  reporter: isCI ? [['list'], ['github'], ['html', { open: 'never' }]] : [['list'], ['html', { open: 'never' }]],
+  // In CI the JSON results feed the Slack summary (scripts/slack-summary.mjs).
+  reporter: isCI
+    ? [['list'], ['github'], ['html', { open: 'never' }], ['json', { outputFile: 'results.json' }]]
+    : [['list'], ['html', { open: 'never' }]],
   metadata: { targetEnv: target.name, baseURL: BASE_URL },
   use: {
     baseURL: BASE_URL,

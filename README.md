@@ -61,6 +61,7 @@ npm run test:dev    # staging, https://staging.istqbdev.cloud
 ```
 
 - Runs in its own workflow, [`playwright.yml`](.github/workflows/playwright.yml): every Monday at 05:00 UTC (both environments), on pull requests that change the folder, and manually from the Actions tab with a choice of `production`, `staging` or `both`.
+- Every scheduled or manual run sends a Slack summary per environment (passed, known issues, new failures, known issues that now pass) through `SLACK_WEBHOOK_URL`; pull request runs do not.
 - Problems already reported on the site are listed in `src/data/known-issues.ts` with their GitHub issue; those tests are expected to fail, so the run is red only for new problems.
 - After a deliberate document update on the site, accept it with `npm run baseline:update -- --page <slug>` (see `tests.md`, "Maintenance in this repository").
 

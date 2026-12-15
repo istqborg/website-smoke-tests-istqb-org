@@ -71,17 +71,28 @@ jobs:
           name: playwright-report-${{ matrix.environment }}
           path: |
             istqb-playwright-tests/playwright-report
+            istqb-playwright-tests/results.json
             istqb-playwright-tests/.scan/scan.json
           include-hidden-files: true
           retention-days: 14
           if-no-files-found: ignore
 
-      - name: Send Slack Notification on failure
-        if: failure() && github.event_name != 'pull_request'
+      # Summary after every scheduled or manual run, success or failure (not for pull requests)
+      - name: Build Slack summary
+        if: always() && github.event_name != 'pull_request'
+        env:
+          ENVIRONMENT: ${{ matrix.environment }}
+          JOB_STATUS: ${{ job.status }}
+          EVENT: ${{ github.event_name }}
+          REF: ${{ github.ref_name }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: node scripts/slack-summary.mjs > slack-payload.json
+
+      - name: Send Slack Notification
+        if: always() && github.event_name != 'pull_request'
         continue-on-error: true
         uses: slackapi/slack-github-action@v3
         with:
           webhook-type: incoming-webhook
           webhook: ${{ secrets.SLACK_WEBHOOK_URL }}
-          payload: |
-            text: ":x: Playwright certification pages tests failed on *${{ matrix.environment }}*. Report: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          payload-file-path: istqb-playwright-tests/slack-payload.json
