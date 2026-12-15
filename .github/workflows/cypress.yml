@@ -222,9 +222,7 @@ jobs:
 
             try {
               const historyDir = '.performance-history';
-              const archiveDir = '.performance-history-archive';
 
-              // Add both history and archive directories
               await exec.exec('git', ['config', 'user.name', 'github-actions[bot]']);
               await exec.exec('git', ['config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com']);
 
@@ -232,12 +230,8 @@ jobs:
                 await exec.exec('git', ['add', historyDir]);
               }
 
-              if (fs.existsSync(archiveDir) && fs.readdirSync(archiveDir).length > 0) {
-                await exec.exec('git', ['add', archiveDir]);
-              }
-
               try {
-                await exec.exec('git', ['commit', '-m', 'chore: update performance history and archives']);
+                await exec.exec('git', ['commit', '-m', 'chore: update performance history']);
                 await exec.exec('git', ['push']);
                 console.log('✅ Performance data committed and pushed');
               } catch {
