@@ -1,0 +1,11 @@
+{
+  "baseUrl": "https://istqb.org",
+  "baseline": "src/data/materials-baseline.json",
+  "paths": {
+    "certified-tester-acceptance-testing-ct-act": "certified-tester-acceptance-testing",
+    "certified-tester-acceptance-testing": "certified-tester-acceptance-testing-ct-act"
+  },
+  "absent": [
+    "certified-tester-advanced-level-test-analyst-retiring"
+  ]
+}

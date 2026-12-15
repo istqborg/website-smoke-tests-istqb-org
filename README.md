@@ -1,6 +1,6 @@
 # ISTQB.org Smoke Tests with Performance Comparison
 
-Cypress-based end-to-end smoke tests for ISTQB.org with performance comparison between staging and production environments.
+Cypress-based end-to-end smoke tests for ISTQB.org with performance comparison between staging and production environments, plus a separate Playwright suite that checks every certification page and the documents it offers ([`istqb-playwright-tests/`](istqb-playwright-tests/)).
 
 > [!WARNING]
 > **This repository is intentionally public. Do not change its visibility to private.**
@@ -47,6 +47,22 @@ Only scenario 1 records performance metrics; scenarios 2-9 are functional checks
 ### Known Issues
 
 - **Recognition Program fails on staging**: `https://istqbdev.cloud/recognition-program/` still uses the old layout without the `#board-institutions` / `#board-individuals` sections, so scenario 8 fails there. Production already has the new layout and passes. The test is intentionally strict and will pass on staging once the page is synced with production.
+
+## Certification Pages Tests (Playwright)
+
+[`istqb-playwright-tests/`](istqb-playwright-tests/) is a separate Playwright + TypeScript project (own `package.json`, Node.js 22.19+). It opens every certification page under `/certifications/`, downloads each document in "Download Materials" once and checks ~660 test cases: links serve the promised file (compared with a recorded baseline), document content (version, sample set, questions/answers, unresolved fields), the certification list against the site index and sitemap, and site health checks. The full specification is in [`istqb-playwright-tests/tests.md`](istqb-playwright-tests/tests.md).
+
+```bash
+cd istqb-playwright-tests
+npm ci
+npx playwright install chromium
+npm test            # production, https://istqb.org
+npm run test:dev    # staging, https://staging.istqbdev.cloud
+```
+
+- Runs in its own workflow, [`playwright.yml`](.github/workflows/playwright.yml): every Monday at 05:00 UTC (both environments), on pull requests that change the folder, and manually from the Actions tab with a choice of `production`, `staging` or `both`.
+- Problems already reported on the site are listed in `src/data/known-issues.ts` with their GitHub issue; those tests are expected to fail, so the run is red only for new problems.
+- After a deliberate document update on the site, accept it with `npm run baseline:update -- --page <slug>` (see `tests.md`, "Maintenance in this repository").
 
 ## Installation
 
@@ -129,7 +145,9 @@ Sample Size         3 x       18 x       3 x        18 x
 
 ## GitHub Actions Workflow
 
-The CI/CD pipeline runs automatically on:
+There are two workflows: `cypress.yml` (smoke and performance tests, described below) and `playwright.yml` (certification pages, weekly and on demand, see [Certification Pages Tests](#certification-pages-tests-playwright)).
+
+The Cypress pipeline runs automatically on:
 - Push to `main` branch
 - Pull requests
 - Every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)
@@ -183,7 +201,9 @@ The workflow sends performance test results to Slack with:
 │   └── cleanup-performance-history.js       # Keeps last 14 days, deletes older data
 ├── .github/
 │   └── workflows/
-│       └── cypress.yml                      # CI/CD pipeline
+│       ├── cypress.yml                      # CI/CD pipeline (Cypress)
+│       └── playwright.yml                   # Certification pages tests (Playwright, weekly)
+├── istqb-playwright-tests/                  # Playwright project (own package.json, see tests.md)
 ├── cypress.config.js                        # Cypress configuration
 └── package.json                             # Project dependencies and scripts
 ```
