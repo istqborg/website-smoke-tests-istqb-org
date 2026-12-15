@@ -2,7 +2,16 @@
 
 /**
  * Performance History Cleanup Script
- * Keeps last 6 months of performance data, archives older data
+ *
+ * Keeps a rolling window of recent measurements in .performance-history/
+ * (used as the "hist" baseline in the comparison report) and moves older
+ * measurements to monthly files in .performance-history-archive/.
+ *
+ * The workflow runs every 6 hours (4x/day) with 3 iterations per run, so
+ * 14 days ≈ 56 runs ≈ ~170 samples per page and environment: enough for a
+ * stable average, short enough to reflect recent changes in a week or two.
+ *
+ * Override with PERF_HISTORY_RETENTION_DAYS if needed.
  */
 
 const fs = require('fs');
@@ -10,13 +19,40 @@ const path = require('path');
 
 const HISTORY_DIR = '.performance-history';
 const ARCHIVE_DIR = '.performance-history-archive';
-const RETENTION_DAYS = 180; // 6 months
+const DEFAULT_RETENTION_DAYS = 14;
+const RETENTION_DAYS = Number(process.env.PERF_HISTORY_RETENTION_DAYS) || DEFAULT_RETENTION_DAYS;
 
 function ensureDir(dir) {
   if (!fs.existsSync(dir)) {
     fs.mkdirSync(dir, { recursive: true });
     console.log(`📁 Created directory: ${dir}`);
   }
+}
+
+function readJsonArray(file) {
+  if (!fs.existsSync(file)) return [];
+  const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+  return Array.isArray(data) ? data : [];
+}
+
+/**
+ * Append measurements to monthly archive files (performance-<env>-YYYY-MM.json),
+ * merging with what is already there instead of overwriting it.
+ */
+function archiveMeasurements(environment, measurements) {
+  const byMonth = {};
+  measurements.forEach(m => {
+    const month = String(m.timestamp || 'unknown').slice(0, 7);
+    (byMonth[month] = byMonth[month] || []).push(m);
+  });
+
+  Object.entries(byMonth).forEach(([month, items]) => {
+    const archiveFile = path.join(ARCHIVE_DIR, `performance-${environment}-${month}.json`);
+    const merged = [...readJsonArray(archiveFile), ...items]
+      .sort((a, b) => String(a.timestamp).localeCompare(String(b.timestamp)));
+    fs.writeFileSync(archiveFile, JSON.stringify(merged, null, 2));
+    console.log(`📦 ${environment}: Archived ${items.length} measurements to ${path.basename(archiveFile)}`);
+  });
 }
 
 function cleanupEnvironment(environment) {
@@ -34,55 +70,40 @@ function cleanupEnvironment(environment) {
       return;
     }
 
-    const now = new Date();
-    const cutoffDate = new Date(now.getTime() - RETENTION_DAYS * 24 * 60 * 60 * 1000);
+    const cutoffDate = new Date(Date.now() - RETENTION_DAYS * 24 * 60 * 60 * 1000);
 
     const recent = [];
     const archived = [];
 
     data.forEach(measurement => {
       const measDate = new Date(measurement.timestamp);
-      if (measDate >= cutoffDate) {
+      // Keep entries without a valid timestamp rather than silently archiving them
+      if (isNaN(measDate) || measDate >= cutoffDate) {
         recent.push(measurement);
       } else {
         archived.push(measurement);
       }
     });
 
-    // Write recent data back
-    if (recent.length > 0) {
-      fs.writeFileSync(historyFile, JSON.stringify(recent, null, 2));
-      console.log(`✅ ${environment}: Kept ${recent.length} recent measurements`);
-    } else {
-      fs.writeFileSync(historyFile, JSON.stringify([], null, 2));
-      console.log(`⚠️  ${environment}: No recent measurements found`);
-    }
-
-    // Archive old data if any
+    // Archive first, so data is never lost if writing the history fails
     if (archived.length > 0) {
-      const archiveDate = new Date(now.getFullYear(), now.getMonth(), 1)
-        .toISOString()
-        .split('T')[0];
-      const archiveFile = path.join(
-        ARCHIVE_DIR,
-        `performance-${environment}-archived-before-${archiveDate}.json`
-      );
-
-      fs.writeFileSync(archiveFile, JSON.stringify(archived, null, 2));
-      console.log(`📦 ${environment}: Archived ${archived.length} old measurements to ${path.basename(archiveFile)}`);
+      archiveMeasurements(environment, archived);
     }
+
+    fs.writeFileSync(historyFile, JSON.stringify(recent, null, 2));
+    console.log(`✅ ${environment}: Kept ${recent.length} measurements from the last ${RETENTION_DAYS} days`);
   } catch (error) {
     console.error(`❌ Error processing ${environment}:`, error.message);
   }
 }
 
-async function main() {
+function main() {
   console.log('🧹 Starting performance history cleanup...\n');
 
   ensureDir(HISTORY_DIR);
   ensureDir(ARCHIVE_DIR);
 
-  console.log(`📅 Retention period: Last ${RETENTION_DAYS} days (6 months)\n`);
+  console.log(`📅 Retention period: last ${RETENTION_DAYS} days\n`);
 
   cleanupEnvironment('staging');
   cleanupEnvironment('production');
@@ -90,7 +111,4 @@ async function main() {
   console.log('\n✨ Cleanup complete!');
 }
 
-main().catch(error => {
-  console.error('Fatal error:', error);
-  process.exit(1);
-});
+main();

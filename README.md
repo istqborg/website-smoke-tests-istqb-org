@@ -110,7 +110,7 @@ After running tests, performance reports are generated in `cypress/results/`:
 - `PERFORMANCE_REPORT.md` - Human-readable markdown report
 - `SLACK_BLOCKS.json` - Slack Block Kit payload for notifications
 
-Historical data is stored in `.performance-history/` and committed back to the repo after each run (6-month retention).
+Historical data is stored in `.performance-history/` and committed back to the repo after each run (rolling 14-day window, older data is moved to `.performance-history-archive/`).
 
 ### Sample Report Format
 
@@ -180,7 +180,7 @@ The workflow sends performance test results to Slack with:
 │   └── results/                             # Generated performance reports (gitignored)
 ├── .performance-history/                    # Historical performance data (committed)
 ├── scripts/
-│   └── cleanup-performance-history.js       # Prunes history older than 6 months
+│   └── cleanup-performance-history.js       # Keeps last 14 days, archives older data
 ├── .github/
 │   └── workflows/
 │       └── cypress.yml                      # CI/CD pipeline
