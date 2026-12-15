@@ -1,0 +1,87 @@
+name: Playwright Certification Pages Tests
+
+# Checks the certification pages and every document they offer (istqb-playwright-tests/).
+# Each run downloads ~230 documents per environment, so it runs weekly, not with every Cypress run.
+on:
+  schedule:
+    # Mondays at 05:00 UTC, both environments
+    - cron: '0 5 * * 1'
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Environment to test'
+        type: choice
+        options:
+          - production
+          - staging
+          - both
+        default: production
+  pull_request:
+    paths:
+      - 'istqb-playwright-tests/**'
+      - '.github/workflows/playwright.yml'
+
+env:
+  NODE_VERSION: '24'
+
+jobs:
+  playwright:
+    name: Playwright (${{ matrix.environment }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        environment: ${{ fromJSON(github.event_name == 'workflow_dispatch' && inputs.environment != 'both' && format('["{0}"]', inputs.environment) || '["production","staging"]') }}
+    defaults:
+      run:
+        working-directory: istqb-playwright-tests
+    env:
+      CI: 'true'
+      # config/targets/prod.json -> https://istqb.org, config/targets/dev.json -> https://staging.istqbdev.cloud
+      TARGET_ENV: ${{ matrix.environment == 'production' && 'prod' || 'dev' }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: istqb-playwright-tests/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Run Playwright tests (${{ matrix.environment }})
+        run: npx playwright test
+
+      - name: Upload report and scan
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report-${{ matrix.environment }}
+          path: |
+            istqb-playwright-tests/playwright-report
+            istqb-playwright-tests/.scan/scan.json
+          include-hidden-files: true
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Send Slack Notification on failure
+        if: failure() && github.event_name != 'pull_request'
+        continue-on-error: true
+        uses: slackapi/slack-github-action@v3
+        with:
+          webhook-type: incoming-webhook
+          webhook: ${{ secrets.SLACK_WEBHOOK_URL }}
+          payload: |
+            text: ":x: Playwright certification pages tests failed on *${{ matrix.environment }}*. Report: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

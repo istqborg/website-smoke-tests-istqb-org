@@ -1,0 +1,1619 @@
+{
+ "certified-tester-acceptance-testing :: ISTQB CT-AcT Sample Exam A- Answers v1.3": {
+  "filename": "ISTQB_CT-AcT_Sample-Exam-A-Answers_v1.3.pdf",
+  "sha256": "a84c881d1363635f713c8d3f9765ed539aa2ec409f6e1d902de39aa5b6cfd2a3",
+  "bytes": 443101,
+  "titleDownloadId": "3587",
+  "iconDownloadId": "3587"
+ },
+ "certified-tester-acceptance-testing :: ISTQB CT-AcT Sample Exam A- Questions v1.3": {
+  "filename": "ISTQB_CT-AcT_Sample-Exam-A-Questions_v1.3.pdf",
+  "sha256": "fe78f9803764ffbcfbf69e0026273683924f1bf1ecaec523e95ec9c5183cffdf",
+  "bytes": 535097,
+  "titleDownloadId": "3586",
+  "iconDownloadId": "3586"
+ },
+ "certified-tester-acceptance-testing :: ISTQB CT-AcT Syllabus v1.0 2019": {
+  "filename": "ISTQB-CT-AcT_Syllabus_v1.0_2019.pdf",
+  "sha256": "e53aec28a8e846f78b4a2a574f4e7006941eda96cd2ade13773fcbdf313adca6",
+  "bytes": 678080,
+  "titleDownloadId": "3585",
+  "iconDownloadId": "3585"
+ },
+ "certified-tester-acceptance-testing :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-acceptance-testing :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-acceptance-testing-ct-act :: ISTQB CT-AcT Sample Exam A- Answers v1.3": {
+  "filename": "ISTQB_CT-AcT_Sample-Exam-A-Answers_v1.3.pdf",
+  "sha256": "a84c881d1363635f713c8d3f9765ed539aa2ec409f6e1d902de39aa5b6cfd2a3",
+  "bytes": 443101,
+  "titleDownloadId": "3587",
+  "iconDownloadId": "3587"
+ },
+ "certified-tester-acceptance-testing-ct-act :: ISTQB CT-AcT Sample Exam A- Questions v1.3": {
+  "filename": "ISTQB_CT-AcT_Sample-Exam-A-Questions_v1.3.pdf",
+  "sha256": "fe78f9803764ffbcfbf69e0026273683924f1bf1ecaec523e95ec9c5183cffdf",
+  "bytes": 535097,
+  "titleDownloadId": "3586",
+  "iconDownloadId": "3586"
+ },
+ "certified-tester-acceptance-testing-ct-act :: ISTQB CT-AcT Syllabus v1.0 2019": {
+  "filename": "ISTQB-CT-AcT_Syllabus_v1.0_2019.pdf",
+  "sha256": "e53aec28a8e846f78b4a2a574f4e7006941eda96cd2ade13773fcbdf313adca6",
+  "bytes": 678080,
+  "titleDownloadId": "3585",
+  "iconDownloadId": "3585"
+ },
+ "certified-tester-acceptance-testing-ct-act :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-acceptance-testing-ct-act :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-advanced-level-agile-technical-tester-ctal-att :: CTAL-ATT Accreditation Guidelines v1.0": {
+  "filename": "ISTQB-CTAL-ATT_Accreditation-Guidelines_V1.0.pdf",
+  "sha256": "1576afda2e513080e43ef1371214052d782b15b8aae3733d7e0aee80f9278fa4",
+  "bytes": 106687,
+  "titleDownloadId": "3663",
+  "iconDownloadId": "3663"
+ },
+ "certified-tester-advanced-level-agile-technical-tester-ctal-att :: CTAL-ATT Overview v1.1": {
+  "filename": "ISTQB-CTAL-ATT_Overview_v1.1.pdf",
+  "sha256": "84b18b68706e32ade893fd6d874d5f982e3cfe6b66d50fca73ec8444161050d2",
+  "bytes": 407766,
+  "titleDownloadId": "3664",
+  "iconDownloadId": "3664"
+ },
+ "certified-tester-advanced-level-agile-technical-tester-ctal-att :: CTAL-ATT Sample Exam Questions v1.3": {
+  "filename": "ISTQB-CTAL-ATT_Sample-Exam-Questions_v1.3.pdf",
+  "sha256": "e745633746fad7930054b28760cfc32e256faec8f06a7ba2ddd79bb0c5e04795",
+  "bytes": 379277,
+  "titleDownloadId": "3659",
+  "iconDownloadId": "3659"
+ },
+ "certified-tester-advanced-level-agile-technical-tester-ctal-att :: CTAL-ATT Syllabus v1.1": {
+  "filename": "ISTQB-CTAL-ATT_Syllabus_v1.1.pdf",
+  "sha256": "9139802e3cbd2e62d8d1de89f5a0d106ee79faa873f9d4860b39908fd52504cf",
+  "bytes": 330127,
+  "titleDownloadId": "3658",
+  "iconDownloadId": "3658"
+ },
+ "certified-tester-advanced-level-agile-technical-tester-ctal-att :: CTAL-ATT_Sample-Exam-Answers_v1.3": {
+  "filename": "ISTQB-CTAL-ATT_Sample-Exam-Answers_v1.3.pdf",
+  "sha256": "11ec44dc31ba72acec2f4091906a4492d6d7f19fcc0d580aea90f60a939eced8",
+  "bytes": 350287,
+  "titleDownloadId": "3660",
+  "iconDownloadId": "3660"
+ },
+ "certified-tester-advanced-level-agile-technical-tester-ctal-att :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-advanced-level-agile-technical-tester-ctal-att :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-advanced-level-agile-tester-ctal-at :: ISTQB CTAL-AT Sample Exam Answers v2.0": {
+  "filename": "ISTQB-CTAL-AT-Sample-Exam-Answers-v2.0-EN-1.pdf",
+  "sha256": "e35e21a6c85e2d65fe2c58f775df8674411488b531bc3183b82408ab6da1a599",
+  "bytes": 136495,
+  "titleDownloadId": "9330",
+  "iconDownloadId": "9330"
+ },
+ "certified-tester-advanced-level-agile-tester-ctal-at :: ISTQB CTAL-AT Sample Exam Questions v2.0": {
+  "filename": "ISTQB-CTAL-AT-Sample-Exam-Questions-v2.0-EN-1.pdf",
+  "sha256": "50afed0ea566f16a0e9a6c4acc578f1aac2a8c3b7f7970891ef97629e315097e",
+  "bytes": 119059,
+  "titleDownloadId": "9327",
+  "iconDownloadId": "9327"
+ },
+ "certified-tester-advanced-level-agile-tester-ctal-at :: ISTQB CTAL-AT Syllabus v2.0": {
+  "filename": "ISTQB-CTAL-AT-Syllabus-v2.0-EN-1.pdf",
+  "sha256": "048dffe3fb25242592acfc7e82dcb1338c9bd57057fdaac138b1c88cdbbf5b6b",
+  "bytes": 466287,
+  "titleDownloadId": "9324",
+  "iconDownloadId": "9324"
+ },
+ "certified-tester-advanced-level-agile-tester-ctal-at :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-advanced-level-agile-tester-ctal-at :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-advanced-level-agile-tester-ctal-at :: ISTQB-CTAL-AT-Accreditation Guidelines-v2.0-EN": {
+  "filename": "ISTQB-CTAL-AT-Accreditation-Guidelines-v2.0-EN-1.pdf",
+  "sha256": "7cdb7d0a206f71398e2a8576360cebea2a0ddf70ddab9844bf5180b39e2d9b86",
+  "bytes": 88453,
+  "titleDownloadId": "9306",
+  "iconDownloadId": "9306"
+ },
+ "certified-tester-advanced-level-technical-test-analyst-ctal-tta :: ISTQB CTAL-TTA Accreditation Guidelines v4.0": {
+  "filename": "ISTQB_CTAL-TTA_Accreditation-Guidelines_v4.0.pdf",
+  "sha256": "c7dd22fcf64f0436b03510f8958f051fef238b867eeff43fc99d9b9235b5a091",
+  "bytes": 132233,
+  "titleDownloadId": "3479",
+  "iconDownloadId": "3479"
+ },
+ "certified-tester-advanced-level-technical-test-analyst-ctal-tta :: ISTQB CTAL-TTA Overview v4.0": {
+  "filename": "ISTQB_CTAL-TTA_Overview_v4.0.pdf",
+  "sha256": "091ce176d8bd6323dcde87d16e9dcfac6e142e4217030a907460a18cec9ea1f8",
+  "bytes": 179183,
+  "titleDownloadId": "3475",
+  "iconDownloadId": "3475"
+ },
+ "certified-tester-advanced-level-technical-test-analyst-ctal-tta :: ISTQB CTAL-TTA Release-Notes v4.0": {
+  "filename": "ISTQB_CTAL-TTA_Release-Notes_v4.0.pdf",
+  "sha256": "d85cc9efa94e3d3edc1c2fe54028ac02318c2a59577add3fd7e17934482a2c17",
+  "bytes": 96814,
+  "titleDownloadId": "3471",
+  "iconDownloadId": "3471"
+ },
+ "certified-tester-advanced-level-technical-test-analyst-ctal-tta :: ISTQB CTAL-TTA Sample Exam Answers v4.2": {
+  "filename": "ISTQB_CTAL-TTA_Sample-Exam-Answers_v4.2.pdf",
+  "sha256": "5781277390d42d8565eb5f9e10db45e36305aeff96130d017bb6b61e1fdc5b60",
+  "bytes": 603885,
+  "titleDownloadId": "3465",
+  "iconDownloadId": "3465"
+ },
+ "certified-tester-advanced-level-technical-test-analyst-ctal-tta :: ISTQB CTAL-TTA Sample Exam Questions v4.2": {
+  "filename": "ISTQB_CTAL-TTA_Sample-Exam-Questions_v4.2.pdf",
+  "sha256": "173dd4f28293229d4d7daa57c3ca8a7be283c4aeefdacb85f6ebf47347d31b5a",
+  "bytes": 639635,
+  "titleDownloadId": "3464",
+  "iconDownloadId": "3464"
+ },
+ "certified-tester-advanced-level-technical-test-analyst-ctal-tta :: ISTQB CTAL-TTA Syllabus v4.0": {
+  "filename": "ISTQB-CTAL-TTA_Syllabus_v4.0.pdf",
+  "sha256": "2275b211b598ef8084a91214c98f1f407771a7ce323edb11cdaf6d772a65fdb7",
+  "bytes": 540717,
+  "titleDownloadId": "3463",
+  "iconDownloadId": "3463"
+ },
+ "certified-tester-advanced-level-technical-test-analyst-ctal-tta :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-advanced-level-technical-test-analyst-ctal-tta :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-advanced-level-test-analyst :: Accreditation Guidelines v2.4": {
+  "filename": "Accreditation-Guidelines-v2.4.pdf",
+  "sha256": "87c1a93bc42f0c4b04d5e5b990b2944fa0b2bcebec53acd567d30f9807cc57f0",
+  "bytes": 210864,
+  "titleDownloadId": "5831",
+  "iconDownloadId": "5831"
+ },
+ "certified-tester-advanced-level-test-analyst :: ISTQB CTAL-TA LO new vs old syllabus.pdf": {
+  "filename": "ISTQB_CTAL-TA_LO-new-vs-old-syllabus.pdf",
+  "sha256": "e4a8351e7d8bda692b98bf22719cd67c0cc8f490b6cc018a0e7e5a6e9cb27b4d",
+  "bytes": 78623,
+  "titleDownloadId": "6363",
+  "iconDownloadId": null
+ },
+ "certified-tester-advanced-level-test-analyst :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-advanced-level-test-analyst :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-advanced-level-test-analyst :: ISTQB_CTAL-TA_Syllabus_v4.0": {
+  "filename": "ISTQB-CTAL-TA-Syllabus-v4.0-EN-4.pdf",
+  "sha256": "fe244bbd457f77577689a5af47dba63bc8cd9ce77d0fed64122815e35d7cfb85",
+  "bytes": 394668,
+  "titleDownloadId": "5745",
+  "iconDownloadId": "5745"
+ },
+ "certified-tester-advanced-level-test-analyst :: ISTQB_CTAL-TA_v4.0_Release-Notes": {
+  "filename": "ISTQB_CTAL-TA_Release-Notes_v4.0.pdf",
+  "sha256": "2ec44525b6bd43b72ed968320cd2acbd0c50cd10f17d1914fb5a79afd2519358",
+  "bytes": 77402,
+  "titleDownloadId": "5762",
+  "iconDownloadId": null
+ },
+ "certified-tester-advanced-level-test-analyst :: ISTQB-CTAL-TA-Sample-Exam-Answers-v4.1.pdf": {
+  "filename": "ISTQB-CTAL-TA-Sample-Exam-Answers-v4.1.pdf",
+  "sha256": "1236b7469f2faf0a6d1527c6553270a43aeb3af95c2766fe02870d6be6f3cd1c",
+  "bytes": 585214,
+  "titleDownloadId": "5759",
+  "iconDownloadId": "5759"
+ },
+ "certified-tester-advanced-level-test-analyst :: ISTQB-CTAL-TA-Sample-Exam-Questions-v4.1.pdf": {
+  "filename": "ISTQB-CTAL-TA-Sample-Exam-Questions-v4.1.pdf",
+  "sha256": "e706ddde9292982210d61d6b401468a48685ca77165dbe530205ee4d6d53e178",
+  "bytes": 688393,
+  "titleDownloadId": "5749",
+  "iconDownloadId": "5749"
+ },
+ "certified-tester-advanced-level-test-automation-engineering-ctal-tae-v2-0 :: ISTQB CTAL-TAE Accreditation Guidelines v1.0": {
+  "filename": "ISTQB_CTAL-TAE_Accreditation_Guidelines_v1.0.pdf",
+  "sha256": "1d6bece5e63f41d2669277c3abf0b0e441b7536ac5215d0cffabb699d45af680",
+  "bytes": 149629,
+  "titleDownloadId": "3443",
+  "iconDownloadId": "3443"
+ },
+ "certified-tester-advanced-level-test-automation-engineering-ctal-tae-v2-0 :: ISTQB CTAL-TAE Sample Exam Answers v2.4": {
+  "filename": "ISTQB_CTAL-TAE_Sample_Exam_Answers_v2.4-1.pdf",
+  "sha256": "66fd41b3f7238da3963208b6fa86de4eac2a36bbd651cbc5d912a978a2ef7543",
+  "bytes": 497743,
+  "titleDownloadId": "3438",
+  "iconDownloadId": "3438"
+ },
+ "certified-tester-advanced-level-test-automation-engineering-ctal-tae-v2-0 :: ISTQB CTAL-TAE Sample Exam Questions v2.4": {
+  "filename": "ISTQB_CTAL-TAE_Sample_Exam_Questions_v2.4-1.pdf",
+  "sha256": "f0b9409aa7ddd08924834e7098150c6b7c942fb7db43b0bc15d84d151bd8322a",
+  "bytes": 395286,
+  "titleDownloadId": "3437",
+  "iconDownloadId": "3437"
+ },
+ "certified-tester-advanced-level-test-automation-engineering-ctal-tae-v2-0 :: ISTQB CTAL-TAE Syllabus v2.0": {
+  "filename": "ISTQB_CTAL-TAE_Syllabus_v2.0.pdf",
+  "sha256": "b6cce409fafd779fd5a854da2f3521a8273724214c5a4f92af89483f8c5d0809",
+  "bytes": 761643,
+  "titleDownloadId": "3435",
+  "iconDownloadId": "3435"
+ },
+ "certified-tester-advanced-level-test-automation-engineering-ctal-tae-v2-0 :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-advanced-level-test-automation-engineering-ctal-tae-v2-0 :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-advanced-level-test-management-ctal-tm-v3-0 :: ISTQB CTAL-TM Accreditation Guidelines v3.0": {
+  "filename": "ISTQB_CTAL-TM_Accreditation-Guidelines_v3.0.pdf",
+  "sha256": "bce94229b38061ca5da33969d17f80919f6dedc4da0614c0862a0ff9692179f2",
+  "bytes": 221944,
+  "titleDownloadId": "3459",
+  "iconDownloadId": "3459"
+ },
+ "certified-tester-advanced-level-test-management-ctal-tm-v3-0 :: ISTQB CTAL-TM Sample Exam A – Answers v1.3.3": {
+  "filename": "ISTQB_CTAL-TM_Sample-Exam-Answers_SETA-v1.3.3.pdf",
+  "sha256": "ccfc22895fc406d3ad43b8b29903ff23db4f3237575ede2bb949412cd35ebb8e",
+  "bytes": 461871,
+  "titleDownloadId": "3451",
+  "iconDownloadId": "3451"
+ },
+ "certified-tester-advanced-level-test-management-ctal-tm-v3-0 :: ISTQB CTAL-TM Sample Exam A – Questions v1.3.3": {
+  "filename": "ISTQB_CTAL-TM_Sample-Exam-Questions_SETA_v1.3.3.pdf",
+  "sha256": "7b1512baa9c34808d95be0f66060b9189e4eedcf215e5f9839f733929fd74111",
+  "bytes": 441692,
+  "titleDownloadId": "3449",
+  "iconDownloadId": "3449"
+ },
+ "certified-tester-advanced-level-test-management-ctal-tm-v3-0 :: ISTQB CTAL-TM Sample Exam B – Answers v1.1": {
+  "filename": "ISTQB-CTAL-TM-Sample-Exam-B-Answers-v1.1.pdf",
+  "sha256": "aa2967b9f600f355e446032c2b54dd30dedc6ead3fcd441fd989e9b0ff10d5f1",
+  "bytes": 287479,
+  "titleDownloadId": "9614",
+  "iconDownloadId": "9614"
+ },
+ "certified-tester-advanced-level-test-management-ctal-tm-v3-0 :: ISTQB CTAL-TM Sample Exam B – Questions v1.1": {
+  "filename": "ISTQB-CTAL-TM-Sample-Exam-B-Questions-v1.1.pdf",
+  "sha256": "728d5b72a7db63836f77b6f4bf594bf65956427d520cafcf6cc4bfca8efed754",
+  "bytes": 379658,
+  "titleDownloadId": "9612",
+  "iconDownloadId": "9612"
+ },
+ "certified-tester-advanced-level-test-management-ctal-tm-v3-0 :: ISTQB CTAL-TM Syllabus v3.0": {
+  "filename": "ISTQB_CTAL-TM_Syllabus_v3.0.pdf",
+  "sha256": "f785b904e52df7a3617600fe58359f94a7fb791a0d1baecfe0e6db8d646cefa5",
+  "bytes": 623953,
+  "titleDownloadId": "3445",
+  "iconDownloadId": "3445"
+ },
+ "certified-tester-advanced-level-test-management-ctal-tm-v3-0 :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-advanced-level-test-management-ctal-tm-v3-0 :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Accreditation Guidelines v2.0": {
+  "filename": "ISTQB_CT-ATLaS_Accreditation_Guidelines_v2.0.pdf",
+  "sha256": "4a6eaa8d5d00b05a0467a4c14ecf0e37905fb17ee4c6d9c1844fb2a0e0effb16",
+  "bytes": 135175,
+  "titleDownloadId": "3544",
+  "iconDownloadId": "3544"
+ },
+ "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Body-of-Knowledge v2.0": {
+  "filename": "ISTQB_CT-ATLaS_Body-of-Knowledge_v2.0.pdf",
+  "sha256": "cdfdbf48430b96e35dd076c1e9687cfabaa4c844e8d09d65026a9e960e1b2b32",
+  "bytes": 2044821,
+  "titleDownloadId": "3533",
+  "iconDownloadId": "3533"
+ },
+ "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Hands-On-Exercise": {
+  "filename": "ISTQB_CT-ATLaS_Hands-On-Exercise.pdf",
+  "sha256": "5c78e2a78c1630bee4a9604134008fa62b4af1f47259ac3c7131422ea6b22110",
+  "bytes": 168926,
+  "titleDownloadId": "3549",
+  "iconDownloadId": "3549"
+ },
+ "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Release Note v2.0": {
+  "filename": "ISTQB_CT-ATLaS_Release-Note_v2.0.pdf",
+  "sha256": "b6724dd8178069781ee8815c07b366de646de04da48b5810595fcbf2eabb5824",
+  "bytes": 78247,
+  "titleDownloadId": "3545",
+  "iconDownloadId": "3545"
+ },
+ "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Sample Exam Answers v2.0": {
+  "filename": "ISTQB_CT-ATLaS_Sample-Exam-Answers_v2.0.pdf",
+  "sha256": "5d113a127da1b694c8c2e11d25225bf8288a701525285403c23704cdd7aa61e9",
+  "bytes": 241865,
+  "titleDownloadId": "3538",
+  "iconDownloadId": "3538"
+ },
+ "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Sample Exam Questions v2.0": {
+  "filename": "ISTQB_CT-ATLaS_Sample-Exam-Questions_v2.0.pdf",
+  "sha256": "88ae160f9048be0f1f024fc6cae0359ab00e7cda29427aed2e9c1bd835fd6869",
+  "bytes": 361786,
+  "titleDownloadId": "3535",
+  "iconDownloadId": "3535"
+ },
+ "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Syllabus v2.0": {
+  "filename": "ISTQB_CT-ATLaS_Syllabus_v2.0.pdf",
+  "sha256": "8441dd218fe0df550673f8a52056ae145705e71b2f21568627679f3617cdcd5b",
+  "bytes": 448452,
+  "titleDownloadId": "3532",
+  "iconDownloadId": "3532"
+ },
+ "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-ai-testing-ct-ai :: ISTQB CT-AI Accreditation Guidelines v1.0": {
+  "filename": "ISTQB_CT-AI_Accreditation-Guidelines_v1.0.pdf",
+  "sha256": "9ab95f13809abc1ec4a8c4a608feaeace3e4d932512cda3a26673c930c275f13",
+  "bytes": 105095,
+  "titleDownloadId": "3516",
+  "iconDownloadId": "3516"
+ },
+ "certified-tester-ai-testing-ct-ai :: ISTQB CT-AI Sample Exam Answers v2.2": {
+  "filename": "ISTQB_CTAI_v2.0_SampleExam-Answers-v2.2.pdf",
+  "sha256": "da2cd751eeb62ddf8e1e136167af59715764c4069584b72c53cee5c5dc927290",
+  "bytes": 564195,
+  "titleDownloadId": "9564",
+  "iconDownloadId": "9564"
+ },
+ "certified-tester-ai-testing-ct-ai :: ISTQB CT-AI Sample Exam Questions v2.2": {
+  "filename": "ISTQB_CTAI_V2.0_SampleExam-Questions-v2.2-1.pdf",
+  "sha256": "01caacc2a7ee10bc45f33bf0d3547a322c6bf8998e38674a255f16d810918f5e",
+  "bytes": 530882,
+  "titleDownloadId": "9561",
+  "iconDownloadId": "9561"
+ },
+ "certified-tester-ai-testing-ct-ai :: ISTQB CT-AI Syllabus v2.0": {
+  "filename": "ISTQB-_CTAI_Syllabus_v2.0_Release.pdf",
+  "sha256": "02160246f3d243aee76af79d7c1c0394c35d10ccc44484f24960e0229302fa83",
+  "bytes": 1117361,
+  "titleDownloadId": "9558",
+  "iconDownloadId": "9558"
+ },
+ "certified-tester-ai-testing-ct-ai :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-ai-testing-ct-ai :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-ai-testing-ct-ai-retiring :: ISTQB CT-AI Accreditation Guidelines v1.0": {
+  "filename": "ISTQB_CT-AI_Accreditation-Guidelines_v1.0.pdf",
+  "sha256": "9ab95f13809abc1ec4a8c4a608feaeace3e4d932512cda3a26673c930c275f13",
+  "bytes": 105095,
+  "titleDownloadId": "3516",
+  "iconDownloadId": "3516"
+ },
+ "certified-tester-ai-testing-ct-ai-retiring :: ISTQB CT-AI Overview v1.0": {
+  "filename": "ISTQB_CT-AI_Overview_v1.0.pdf",
+  "sha256": "927eeb432da4b7ef323b74d50dfd0c8dea25e8856926203c6ec906786fe0e352",
+  "bytes": 246872,
+  "titleDownloadId": "3515",
+  "iconDownloadId": "3515"
+ },
+ "certified-tester-ai-testing-ct-ai-retiring :: ISTQB CT-AI Release-Notes v1.0": {
+  "filename": "ISTQB_CT-AI_Release-Notes_v1.0.pdf",
+  "sha256": "a5581e56f739da7d70f3b3209dd19e8c51912900c650e8b072d98ce1c188a8ec",
+  "bytes": 62266,
+  "titleDownloadId": "3517",
+  "iconDownloadId": "3517"
+ },
+ "certified-tester-ai-testing-ct-ai-retiring :: ISTQB CT-AI Sample Exam Answers v1.3": {
+  "filename": "ISTQB_CT-AI_Sample-Exam-Answers_v1.3.pdf",
+  "sha256": "b234868149dacbd11b6b5906dacb17cdba7a65a5ef71d12473e12de0dda2e87a",
+  "bytes": 341220,
+  "titleDownloadId": "3510",
+  "iconDownloadId": "3510"
+ },
+ "certified-tester-ai-testing-ct-ai-retiring :: ISTQB CT-AI Sample Exam Questions v1.3": {
+  "filename": "ISTQB_CT-AI_Sample-Exam-Questions_v1.3.pdf",
+  "sha256": "389178e5ae507afcb7b32cc1347278cffdb0628da25cc9af2f679dfe1b1412ba",
+  "bytes": 337022,
+  "titleDownloadId": "3509",
+  "iconDownloadId": "3509"
+ },
+ "certified-tester-ai-testing-ct-ai-retiring :: ISTQB CT-AI Syllabus v1.0": {
+  "filename": "ISTQB_CT-AI_Syllabus_v1.0_mghocmT.pdf",
+  "sha256": "26b4af2eed15a9d42ffb6f74bd02f66e81bef13c617cd7d3735831c91ead06a6",
+  "bytes": 1386643,
+  "titleDownloadId": "3505",
+  "iconDownloadId": "3505"
+ },
+ "certified-tester-ai-testing-ct-ai-retiring :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-ai-testing-ct-ai-retiring :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-automotive-software-tester-ct-aut :: ISTQB CT-AuT Sample Exam A- Answers": {
+  "filename": "ISTQB_CT-AuT_Sample-Exam-A-Answers_EN-1.pdf",
+  "sha256": "5869a984593c6758edcfd5cb828ee14a84cbfd3a780bb7208c1788d8db6ca933",
+  "bytes": 317930,
+  "titleDownloadId": "3617",
+  "iconDownloadId": "3617"
+ },
+ "certified-tester-automotive-software-tester-ct-aut :: ISTQB CT-AuT Sample Exam A- Questions": {
+  "filename": "ISTQB_CT-AuT_Sample-Exam-A-Questions_EN-1.pdf",
+  "sha256": "a964f0fa6480f9b027bd8e696ebbbf85a2868754af89f5de5d886d49a24e491b",
+  "bytes": 279112,
+  "titleDownloadId": "3616",
+  "iconDownloadId": "3616"
+ },
+ "certified-tester-automotive-software-tester-ct-aut :: ISTQB CT-AuT Syllabus v2.1.1": {
+  "filename": "ISTQB_CT-AuT_Syllabus_EN-1.pdf",
+  "sha256": "27cf7046fc4a3573e479136ced484766bf7559b5851079d0f527bb579e38f6ed",
+  "bytes": 1059328,
+  "titleDownloadId": "3615",
+  "iconDownloadId": "3615"
+ },
+ "certified-tester-automotive-software-tester-ct-aut :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-automotive-software-tester-ct-aut :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-digital-accessibility-testing :: CT-DAT Accreditation Guidelines v1.0": {
+  "filename": "ISTQB_CT-DAT_Accreditation-Guidelines_GA_v1.0.pdf",
+  "sha256": "870f5b0efd53f1967033ede312e53d8a7eb0c1bd6d0a468912b9e602b058ad58",
+  "bytes": 245744,
+  "titleDownloadId": "10539",
+  "iconDownloadId": "10539"
+ },
+ "certified-tester-digital-accessibility-testing :: CT-DAT Sample Exam Answers v1.0": {
+  "filename": "ISTQB_CT-DAT_Sample-Exam-Answers_GA_v1.0.pdf",
+  "sha256": "79a1a2d675b0b620797bead28d60aae4171df5db2f4fb2dfff66eb35453e7d53",
+  "bytes": 404680,
+  "titleDownloadId": "10538",
+  "iconDownloadId": "10538"
+ },
+ "certified-tester-digital-accessibility-testing :: CT-DAT Sample Exam Questions v1.0": {
+  "filename": "ISTQB_CT-DAT_Sample-Exam-Questions_GA_v1.0.pdf",
+  "sha256": "1d729e4d82ca90b8dcb35d3b53b418ee50620a8f9d9082a7755c670e01baca9e",
+  "bytes": 383728,
+  "titleDownloadId": "10537",
+  "iconDownloadId": "10537"
+ },
+ "certified-tester-digital-accessibility-testing :: CT-DAT Syllabus v1.0": {
+  "filename": "ISTQB_CT-DAT_Syllabus_GA_v1.0.pdf",
+  "sha256": "651608a62129a181ce2f03d6e41095fcebdad468eefa4b428710d76447ad6204",
+  "bytes": 937514,
+  "titleDownloadId": "10532",
+  "iconDownloadId": "10532"
+ },
+ "certified-tester-digital-accessibility-testing :: ISTQB CT-DAT Press Release & FAQs": {
+  "filename": "ISTQB-CT-DAT-Press-Release-FAQs.pdf",
+  "sha256": "fbe804c504cebc83986c0ad9ffbde95dcc275bcb31bc94a39c7fc32d1d80fb1f",
+  "bytes": 56685,
+  "titleDownloadId": "10732",
+  "iconDownloadId": "10732"
+ },
+ "certified-tester-digital-accessibility-testing :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-digital-accessibility-testing :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-expert-level-assessing-test-processes-ctel-itp-atp :: CTEL-ITP Syllabus v1.0 2011": {
+  "filename": "ISTQB-CTEL-ITP_Syllabus_v1.0_2011.pdf",
+  "sha256": "fc65d84e142b8291e6db398bbea59d08be2a2e6179613551114d48745acece70",
+  "bytes": 834843,
+  "titleDownloadId": "3669",
+  "iconDownloadId": "3669"
+ },
+ "certified-tester-expert-level-assessing-test-processes-ctel-itp-atp :: CTEL-ITP-Part 1 Sample Exam A- Answers v1.1": {
+  "filename": "ISTQB_CTEL-ITP-Part_1_Sample_Exam-A-Answers_v1.1.pdf",
+  "sha256": "297394c4f6c26296bc87c773738d49da50be8208d0e9746a9de6590ba574d995",
+  "bytes": 552659,
+  "titleDownloadId": "3671",
+  "iconDownloadId": "3671"
+ },
+ "certified-tester-expert-level-assessing-test-processes-ctel-itp-atp :: CTEL-ITP-Part 1 Sample Exam A- Questions v1.1": {
+  "filename": "ISTQB_CTEL-ITP-Part_1_Sample_Exam-A-Questions_v1.1.pdf",
+  "sha256": "b9ad8b56b81ccdad03fb6f0b59f031fbed0aa7faa34a9b891df66ae769122aff",
+  "bytes": 510128,
+  "titleDownloadId": "3670",
+  "iconDownloadId": "3670"
+ },
+ "certified-tester-expert-level-assessing-test-processes-ctel-itp-atp :: ISTQB-CTEL Exam Structure and Rules v2.32 Expert Level": {
+  "filename": "ISTQB_CTEL_Exam_Structure_and_Rules_v2.32.pdf",
+  "sha256": "8304fa33adab8afb34f27dc6883f8a9cf0e8de4b8c6f457827a9e7652d23b217",
+  "bytes": 353930,
+  "titleDownloadId": "3834",
+  "iconDownloadId": "3834"
+ },
+ "certified-tester-expert-level-assessing-test-processes-ctel-itp-atp :: ISTQB-CTEL Expert_Level Rules and Recommendations v1.1 Expert Level": {
+  "filename": "ISTQB_CTEL_Expert_Level_Rules_and__Recommendations_v1.1.pdf",
+  "sha256": "66946df835f73e8ce6f9cf36980d8763e59a72639a65337a35b402c275e177fd",
+  "bytes": 214335,
+  "titleDownloadId": "3835",
+  "iconDownloadId": "3835"
+ },
+ "certified-tester-expert-level-assessing-test-processes-ctel-itp-atp :: ISTQB-EL Certification Extension Policy v1.1": {
+  "filename": "ISTQB_EL_Certification_Extension_Policy_v1.1.pdf",
+  "sha256": "c41feca2b2373828213cf3a9e38c29e14c4ae2e45c16486ed5dcc42d717cea16",
+  "bytes": 204735,
+  "titleDownloadId": "3675",
+  "iconDownloadId": "3675"
+ },
+ "certified-tester-expert-level-implementing-test-process-improvement-ctel-itp-itpi :: CTEL-ITP Syllabus v1.0 2011": {
+  "filename": "ISTQB-CTEL-ITP_Syllabus_v1.0_2011.pdf",
+  "sha256": "fc65d84e142b8291e6db398bbea59d08be2a2e6179613551114d48745acece70",
+  "bytes": 834843,
+  "titleDownloadId": "3677",
+  "iconDownloadId": "3677"
+ },
+ "certified-tester-expert-level-implementing-test-process-improvement-ctel-itp-itpi :: CTEL-ITP-Part 2 Sample Exam A- Answers v1.1": {
+  "filename": "ISTQB_CTEL-ITP-Part_2_Sample_Exam-A-Answers_v1.1.pdf",
+  "sha256": "fc5a1f2cd5a3a09ed6809b0febd47d9a21af898f1d099aa81b01c9f759eebc73",
+  "bytes": 579818,
+  "titleDownloadId": "3680",
+  "iconDownloadId": "3680"
+ },
+ "certified-tester-expert-level-implementing-test-process-improvement-ctel-itp-itpi :: CTEL-ITP-Part 2 Sample Exam A- Questions v1.1": {
+  "filename": "ISTQB_CTEL-ITP-Part_2_Sample_Exam-A-Questions_v1.1.pdf",
+  "sha256": "f77803baf0ad6a2067e7ef293b0ffba980b626a8d219392a28f2f15687b4bebf",
+  "bytes": 637998,
+  "titleDownloadId": "3678",
+  "iconDownloadId": "3678"
+ },
+ "certified-tester-expert-level-implementing-test-process-improvement-ctel-itp-itpi :: ISTQB-CTEL Exam Structure and Rules v2.32 Expert Level": {
+  "filename": "ISTQB_CTEL_Exam_Structure_and_Rules_v2.32.pdf",
+  "sha256": "8304fa33adab8afb34f27dc6883f8a9cf0e8de4b8c6f457827a9e7652d23b217",
+  "bytes": 353930,
+  "titleDownloadId": "3834",
+  "iconDownloadId": "3834"
+ },
+ "certified-tester-expert-level-implementing-test-process-improvement-ctel-itp-itpi :: ISTQB-CTEL Expert_Level Rules and Recommendations v1.1 Expert Level": {
+  "filename": "ISTQB_CTEL_Expert_Level_Rules_and__Recommendations_v1.1.pdf",
+  "sha256": "66946df835f73e8ce6f9cf36980d8763e59a72639a65337a35b402c275e177fd",
+  "bytes": 214335,
+  "titleDownloadId": "3835",
+  "iconDownloadId": "3835"
+ },
+ "certified-tester-expert-level-implementing-test-process-improvement-ctel-itp-itpi :: ISTQB-EL Certification Extension Policy v1.1": {
+  "filename": "ISTQB_EL_Certification_Extension_Policy_v1.1.pdf",
+  "sha256": "c41feca2b2373828213cf3a9e38c29e14c4ae2e45c16486ed5dcc42d717cea16",
+  "bytes": 204735,
+  "titleDownloadId": "3685",
+  "iconDownloadId": "3685"
+ },
+ "certified-tester-expert-level-test-management :: ISTQB CTEL-TM Accreditation Guidelines": {
+  "filename": "ISTQB-CTEL-TM-Accreditation-Release.pdf",
+  "sha256": "edb0a391d0b76a491c2ac45949acdb70c130030136c77b9c47160feb58406d12",
+  "bytes": 187149,
+  "titleDownloadId": "10606",
+  "iconDownloadId": "10606"
+ },
+ "certified-tester-expert-level-test-management :: ISTQB CTEL-TM Sample Exam Answers v2.0": {
+  "filename": "CTEL-TM-Expert-Level-Sample-Exam-Answers-Test-Management-V2.0-Release.pdf",
+  "sha256": "632669f9d2dfd0284d39bd90c9cbbce8ce2e9c147fd6ed2d9d7d0f2a353c3ccf",
+  "bytes": 335926,
+  "titleDownloadId": "10603",
+  "iconDownloadId": "10603"
+ },
+ "certified-tester-expert-level-test-management :: ISTQB CTEL-TM Sample Exam Questions v2.0": {
+  "filename": "CTEL-TM-Expert-Level-Sample-Exam-Questions-Test-Management-V2.0-Release.pdf",
+  "sha256": "165ffbf4ea627aa14ba84225067a387052ef8e57ffdae5ed4f03e150d13e5c3a",
+  "bytes": 413731,
+  "titleDownloadId": "10601",
+  "iconDownloadId": "10601"
+ },
+ "certified-tester-expert-level-test-management :: ISTQB CTEL-TM Syllabus v2.0": {
+  "filename": "CTEL-TM-Expert-Level-Syllabus-Test-Management-V2.0-Release.pdf",
+  "sha256": "0ec0638471ed2320cc6639b37c04b78dc35c7c8b17f8c2b7be34a0fa8ac02cae",
+  "bytes": 1049581,
+  "titleDownloadId": "10595",
+  "iconDownloadId": "10595"
+ },
+ "certified-tester-expert-level-test-management :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-expert-level-test-management-managing-the-test-team-ctel-tm-mtt :: CTEL-TM Sample Exam A- Answers v1.0.1": {
+  "filename": "ISTQB_CTEL-TM_Sample-Exam-A-Answers_v1.0.1.pdf",
+  "sha256": "aad9c043d9e8eeffbf40aae8f690373a97d5d916a06d1b1f46532887769663c3",
+  "bytes": 93689,
+  "titleDownloadId": "3720",
+  "iconDownloadId": "3720"
+ },
+ "certified-tester-expert-level-test-management-managing-the-test-team-ctel-tm-mtt :: CTEL-TM Sample Exam A- Questions v1.0.1": {
+  "filename": "ISTQB_CTEL-TM_Sample-Exam-A-Questions_v1.0.1_k4IOiqE.pdf",
+  "sha256": "4c68a3736b831e4900c3a259245fbf2065d5c5d18ad2f9984f04e8a0eeb3bca9",
+  "bytes": 347940,
+  "titleDownloadId": "3718",
+  "iconDownloadId": "3718"
+ },
+ "certified-tester-expert-level-test-management-managing-the-test-team-ctel-tm-mtt :: CTEL-TM Syllabus v1.0 2011": {
+  "filename": "ISTQB-CTEL-TM_Syllabus_v1.0_2011.pdf",
+  "sha256": "d4fac85bc36cf86325b3810fd302515edf5b146035eaa8e8a245c01351f97547",
+  "bytes": 910311,
+  "titleDownloadId": "3709",
+  "iconDownloadId": "3709"
+ },
+ "certified-tester-expert-level-test-management-managing-the-test-team-ctel-tm-mtt :: ISTQB-CTEL Exam Structure and Rules v2.32 Expert Level": {
+  "filename": "ISTQB_CTEL_Exam_Structure_and_Rules_v2.32.pdf",
+  "sha256": "8304fa33adab8afb34f27dc6883f8a9cf0e8de4b8c6f457827a9e7652d23b217",
+  "bytes": 353930,
+  "titleDownloadId": "3834",
+  "iconDownloadId": "3834"
+ },
+ "certified-tester-expert-level-test-management-managing-the-test-team-ctel-tm-mtt :: ISTQB-CTEL Expert_Level Rules and Recommendations v1.1 Expert Level": {
+  "filename": "ISTQB_CTEL_Expert_Level_Rules_and__Recommendations_v1.1.pdf",
+  "sha256": "66946df835f73e8ce6f9cf36980d8763e59a72639a65337a35b402c275e177fd",
+  "bytes": 214335,
+  "titleDownloadId": "3835",
+  "iconDownloadId": "3835"
+ },
+ "certified-tester-expert-level-test-management-managing-the-test-team-ctel-tm-mtt :: ISTQB-EL Certification Extension Policy v1.1": {
+  "filename": "ISTQB_EL_Certification_Extension_Policy_v1.1.pdf",
+  "sha256": "c41feca2b2373828213cf3a9e38c29e14c4ae2e45c16486ed5dcc42d717cea16",
+  "bytes": 204735,
+  "titleDownloadId": "3730",
+  "iconDownloadId": "3730"
+ },
+ "certified-tester-expert-level-test-management-operational-test-management-ctel-tm-otm :: CTEL-TM Sample Exam A- Answers v1.0.1": {
+  "filename": "ISTQB_CTEL-TM_Sample-Exam-A-Answers_v1.0.1.pdf",
+  "sha256": "aad9c043d9e8eeffbf40aae8f690373a97d5d916a06d1b1f46532887769663c3",
+  "bytes": 93689,
+  "titleDownloadId": "3698",
+  "iconDownloadId": "3698"
+ },
+ "certified-tester-expert-level-test-management-operational-test-management-ctel-tm-otm :: CTEL-TM Sample Exam A- Questions v1.0.1": {
+  "filename": "ISTQB_CTEL-TM_Sample-Exam-A-Questions_v1.0.1_k4IOiqE.pdf",
+  "sha256": "4c68a3736b831e4900c3a259245fbf2065d5c5d18ad2f9984f04e8a0eeb3bca9",
+  "bytes": 347940,
+  "titleDownloadId": "3696",
+  "iconDownloadId": "3696"
+ },
+ "certified-tester-expert-level-test-management-operational-test-management-ctel-tm-otm :: CTEL-TM Syllabus v1.0 2011": {
+  "filename": "ISTQB-CTEL-TM_Syllabus_v1.0_2011.pdf",
+  "sha256": "d4fac85bc36cf86325b3810fd302515edf5b146035eaa8e8a245c01351f97547",
+  "bytes": 910311,
+  "titleDownloadId": "3695",
+  "iconDownloadId": "3695"
+ },
+ "certified-tester-expert-level-test-management-operational-test-management-ctel-tm-otm :: ISTQB-CTEL Exam Structure and Rules v2.32 Expert Level": {
+  "filename": "ISTQB_CTEL_Exam_Structure_and_Rules_v2.32.pdf",
+  "sha256": "8304fa33adab8afb34f27dc6883f8a9cf0e8de4b8c6f457827a9e7652d23b217",
+  "bytes": 353930,
+  "titleDownloadId": "3834",
+  "iconDownloadId": "3834"
+ },
+ "certified-tester-expert-level-test-management-operational-test-management-ctel-tm-otm :: ISTQB-CTEL Expert_Level Rules and Recommendations v1.1 Expert Level": {
+  "filename": "ISTQB_CTEL_Expert_Level_Rules_and__Recommendations_v1.1.pdf",
+  "sha256": "66946df835f73e8ce6f9cf36980d8763e59a72639a65337a35b402c275e177fd",
+  "bytes": 214335,
+  "titleDownloadId": "3835",
+  "iconDownloadId": "3835"
+ },
+ "certified-tester-expert-level-test-management-operational-test-management-ctel-tm-otm :: ISTQB-EL Certification Extension Policy v1.1": {
+  "filename": "ISTQB_EL_Certification_Extension_Policy_v1.1.pdf",
+  "sha256": "c41feca2b2373828213cf3a9e38c29e14c4ae2e45c16486ed5dcc42d717cea16",
+  "bytes": 204735,
+  "titleDownloadId": "3705",
+  "iconDownloadId": "3705"
+ },
+ "certified-tester-expert-level-test-management-strategic-test-management-ctel-tm-sm :: CTEL-TM Sample Exam A- Answers v1.0.1": {
+  "filename": "ISTQB_CTEL-TM_Sample-Exam-A-Answers_v1.0.1.pdf",
+  "sha256": "aad9c043d9e8eeffbf40aae8f690373a97d5d916a06d1b1f46532887769663c3",
+  "bytes": 93689,
+  "titleDownloadId": "3690",
+  "iconDownloadId": "3690"
+ },
+ "certified-tester-expert-level-test-management-strategic-test-management-ctel-tm-sm :: CTEL-TM Sample Exam A- Questions v1.0.1": {
+  "filename": "ISTQB_CTEL-TM_Sample-Exam-A-Questions_v1.0.1_k4IOiqE.pdf",
+  "sha256": "4c68a3736b831e4900c3a259245fbf2065d5c5d18ad2f9984f04e8a0eeb3bca9",
+  "bytes": 347940,
+  "titleDownloadId": "3689",
+  "iconDownloadId": "3689"
+ },
+ "certified-tester-expert-level-test-management-strategic-test-management-ctel-tm-sm :: CTEL-TM Syllabus v1.0 2011": {
+  "filename": "ISTQB-CTEL-TM_Syllabus_v1.0_2011.pdf",
+  "sha256": "d4fac85bc36cf86325b3810fd302515edf5b146035eaa8e8a245c01351f97547",
+  "bytes": 910311,
+  "titleDownloadId": "3687",
+  "iconDownloadId": "3687"
+ },
+ "certified-tester-expert-level-test-management-strategic-test-management-ctel-tm-sm :: ISTQB-CTEL Exam Structure and Rules v2.32 Expert Level": {
+  "filename": "ISTQB_CTEL_Exam_Structure_and_Rules_v2.32.pdf",
+  "sha256": "8304fa33adab8afb34f27dc6883f8a9cf0e8de4b8c6f457827a9e7652d23b217",
+  "bytes": 353930,
+  "titleDownloadId": "3834",
+  "iconDownloadId": "3834"
+ },
+ "certified-tester-expert-level-test-management-strategic-test-management-ctel-tm-sm :: ISTQB-CTEL Expert_Level Rules and Recommendations v1.1 Expert Level": {
+  "filename": "ISTQB_CTEL_Expert_Level_Rules_and__Recommendations_v1.1.pdf",
+  "sha256": "66946df835f73e8ce6f9cf36980d8763e59a72639a65337a35b402c275e177fd",
+  "bytes": 214335,
+  "titleDownloadId": "3835",
+  "iconDownloadId": "3835"
+ },
+ "certified-tester-expert-level-test-management-strategic-test-management-ctel-tm-sm :: ISTQB-EL Certification Extension Policy v1.1": {
+  "filename": "ISTQB_EL_Certification_Extension_Policy_v1.1.pdf",
+  "sha256": "c41feca2b2373828213cf3a9e38c29e14c4ae2e45c16486ed5dcc42d717cea16",
+  "bytes": 204735,
+  "titleDownloadId": "3693",
+  "iconDownloadId": "3693"
+ },
+ "certified-tester-finance-testing-ct-ft :: CT-FT Accreditation Guidelines v1.0": {
+  "filename": "ISTQB-CT-FT_Accreditation-Guidelines-1.0.docx",
+  "sha256": "5de9b06b42306d1c19926d1d921cc8187107003303df6d641126a9dac68a01e5",
+  "bytes": 82293,
+  "titleDownloadId": "9680",
+  "iconDownloadId": "9680"
+ },
+ "certified-tester-finance-testing-ct-ft :: CT-FT Sample Exam Answers v1.0": {
+  "filename": "ISTQB-CT-FT_Sample_Exam_Set_A_Answers_v1.0-2.pdf",
+  "sha256": "f18004d30d5b00573701a97bc01123c0396346c26a40f96149070e344e34211f",
+  "bytes": 449976,
+  "titleDownloadId": "9678",
+  "iconDownloadId": "9678"
+ },
+ "certified-tester-finance-testing-ct-ft :: CT-FT Sample Exam Questions v1.0": {
+  "filename": "ISTQB-CT-FT_Sample_Exam_Set_A_Questions_v1.0-2.pdf",
+  "sha256": "cfd27bc10f13705d025e148d755168b532b5889f64a75c81cf82ee91e2a14d6a",
+  "bytes": 391924,
+  "titleDownloadId": "9676",
+  "iconDownloadId": "9676"
+ },
+ "certified-tester-finance-testing-ct-ft :: CT-FT Syllabus v1.0": {
+  "filename": "ISTQB-CT-FT-Syllabus-Release-v1.0.pdf",
+  "sha256": "cbcd926f4c3621539421e4ec79561daa37ca6202f87bab05700bae4eb59f8dd1",
+  "bytes": 888371,
+  "titleDownloadId": "9870",
+  "iconDownloadId": "9870"
+ },
+ "certified-tester-finance-testing-ct-ft :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-finance-testing-ct-ft :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-foundation-level-agile-tester-ctfl-at :: ISTQB CTFL-AT Sample Exam Answers v1.3": {
+  "filename": "ISTQB_CTFL-AT_Sample-Exam-Answers_v1.3.pdf",
+  "sha256": "1eca6a430a7f4046669c33e5429f626be886c98c3794ef0697848ef5baaca100",
+  "bytes": 419842,
+  "titleDownloadId": "3649",
+  "iconDownloadId": "3649"
+ },
+ "certified-tester-foundation-level-agile-tester-ctfl-at :: ISTQB CTFL-AT Sample Exam Questions v1.3": {
+  "filename": "ISTQB_CTFL-AT_Sample-Exam-Questions_v1.3_FeITCRH.pdf",
+  "sha256": "0a21f493ca67d3ee40bf4c286d4c22bdb65ea59e082637a780267118a36c0571",
+  "bytes": 388050,
+  "titleDownloadId": "3648",
+  "iconDownloadId": "3648"
+ },
+ "certified-tester-foundation-level-agile-tester-ctfl-at :: ISTQB CTFL-AT Syllabus v1.0": {
+  "filename": "ISTQB-CTFL-AT_Syllabus_v1.0.pdf",
+  "sha256": "e00e0773a374c719ac383298f419af0435b196867282b3f60256ea0aec1405b4",
+  "bytes": 592015,
+  "titleDownloadId": "3647",
+  "iconDownloadId": "3647"
+ },
+ "certified-tester-foundation-level-agile-tester-ctfl-at :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-foundation-level-agile-tester-ctfl-at :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-foundation-level-agile-tester-ctfl-at :: ISTQB-CTFL-AT Overview v1.0": {
+  "filename": "ISTQB-CTFL-AT_Overview_v1.0_80JMrDA.pdf",
+  "sha256": "c7b43bfbdbf6da4678e34bc1237325b64b1c0f09ab1c5b8de0ac1dec234f5b06",
+  "bytes": 239192,
+  "titleDownloadId": "3652",
+  "iconDownloadId": "3652"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB CTFL Accreditation Guidelines v4.0": {
+  "filename": "ISTQB_CTFL_Accreditation-Guidelines_v4.0.pdf",
+  "sha256": "af7eda71b029e446319c7b32329ab41f2b759f128fd2947971411b69c41f4694",
+  "bytes": 195602,
+  "titleDownloadId": "3340",
+  "iconDownloadId": "3340"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB CTFL Syllabus v4.0.1": {
+  "filename": "ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+  "sha256": "3b072f81db5c7671aadacc42553e726faa93913a969cc7a89e9dc28c2318d1f1",
+  "bytes": 1061189,
+  "titleDownloadId": "3345",
+  "iconDownloadId": "3345"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB CTFL v4.0 Sample Exam A- Answers v1.7": {
+  "filename": "ISTQB_CTFL_v4.0_Sample-Exam-A-Answers_v1.7.pdf",
+  "sha256": "cd7724806a645a128be41b426782570998fa1694ef5eff4a3239756cc2b579da",
+  "bytes": 395640,
+  "titleDownloadId": "3357",
+  "iconDownloadId": "3357"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB CTFL v4.0 Sample Exam A- Questions v1.7": {
+  "filename": "ISTQB_CTFL_v4.0_Sample-Exam-A-Questions_v1.7.pdf",
+  "sha256": "f2996eec47914c04ea5b94422a5d98018ef3b04e44d27900b76a68050a64efb3",
+  "bytes": 370689,
+  "titleDownloadId": "3352",
+  "iconDownloadId": "3352"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB CTFL v4.0 Sample Exam B- Answers v1.7": {
+  "filename": "ISTQB_CTFL_v4.0_Sample-Exam-B-Answers_v1.7.pdf",
+  "sha256": "d4b616a7927216767e1aae3f1240a7fa8e124c0a423f58ad218228e32814b335",
+  "bytes": 409156,
+  "titleDownloadId": "3365",
+  "iconDownloadId": "3365"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB CTFL v4.0 Sample Exam B- Questions v1.7": {
+  "filename": "ISTQB_CTFL_v4.0_Sample-Exam-B-Questions_v1.7.pdf",
+  "sha256": "861ae3a9658aca04b61b841bf9f53d68dc9b5e0c780aa6fb68c2fb2760f3982d",
+  "bytes": 306975,
+  "titleDownloadId": "3359",
+  "iconDownloadId": "3359"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB CTFL v4.0 Sample Exam C- Answers v1.6": {
+  "filename": "ISTQB_CTFL_v4.0_Sample-Exam-C-Answers_v1.6.pdf",
+  "sha256": "dd85bff947aadb22b724ecb1a1104a9ee1d9e059e14390c2ee92c91d8fd65683",
+  "bytes": 386312,
+  "titleDownloadId": "3372",
+  "iconDownloadId": "3372"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB CTFL v4.0 Sample Exam C- Questions v1.6": {
+  "filename": "ISTQB_CTFL_v4.0_Sample-Exam-C-Questions_v1.6.pdf",
+  "sha256": "0ae653c7704674267674ed6cfd2f84b3b7a89b7e8017563b8c8aaa0e132c3141",
+  "bytes": 331623,
+  "titleDownloadId": "3369",
+  "iconDownloadId": "3369"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB CTFL v4.0 Sample Exam D- Answers v1.5": {
+  "filename": "ISTQB_CTFL_v4.0_Sample-Exam-D-Answers_v1.5.pdf",
+  "sha256": "aa55a690e819755f42cde11b2340b823353a3bbcec48bbcab5c7b42744f4144e",
+  "bytes": 364383,
+  "titleDownloadId": "3380",
+  "iconDownloadId": "3380"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB CTFL v4.0 Sample Exam D- Questions v1.5": {
+  "filename": "ISTQB_CTFL_v4.0_Sample-Exam-D-Questions_v1.5.pdf",
+  "sha256": "fe11bffb1c823a4addb57bfedd9a88f56e8abf8f87d6716976ab53d5b14dc720",
+  "bytes": 265597,
+  "titleDownloadId": "3376",
+  "iconDownloadId": "3376"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-foundation-level-ctfl-v4-0 :: Release Notes Certified Tester Foundation Level Syllabus": {
+  "filename": "ISTQB_CTFL_Release-Notes_v4.0_CHzRtzh.pdf",
+  "sha256": "1d106d8d56302872c2b56e61d278f57b77ee60259cf7bb7f7c509adc15b14474",
+  "bytes": 110690,
+  "titleDownloadId": "3336",
+  "iconDownloadId": "3336"
+ },
+ "certified-tester-gambling-industry-tester-ct-gt :: Gambling Industry Tester Specialist Accreditation Guidelines v2019": {
+  "filename": "Gambling_Industry_Tester_Specialist_Accreditation_Guidelines_v2019.pdf",
+  "sha256": "4f58ef6aa7cb157df06bcca4ef75682dfa0181b87b1ad8174767b15b3b043c4b",
+  "bytes": 123579,
+  "titleDownloadId": "3641",
+  "iconDownloadId": "3641"
+ },
+ "certified-tester-gambling-industry-tester-ct-gt :: Gambling Industry Tester Specialist Overview v2019": {
+  "filename": "Gambling_Industry_Tester_Specialist_Overview_v2019.pdf",
+  "sha256": "28e10521375dc3ea22a58a2c90494094f73fcdab7e547eb5d60563bc4e983970",
+  "bytes": 1301114,
+  "titleDownloadId": "3639",
+  "iconDownloadId": "3639"
+ },
+ "certified-tester-gambling-industry-tester-ct-gt :: ISTQB CT-GT Sample Exam A Questions v1.0.1": {
+  "filename": "ISTQB_CT-GT_Sample-Exam-A-Questions_v1.0.1.pdf",
+  "sha256": "79f4a3f8fe703700ea6ffe008789b1cdfd0bb5e0e55d223c1e30e84f3a8d7895",
+  "bytes": 172035,
+  "titleDownloadId": "3633",
+  "iconDownloadId": "3633"
+ },
+ "certified-tester-gambling-industry-tester-ct-gt :: ISTQB CT-GT Sample Exam A- Answers v1.0.1": {
+  "filename": "ISTQB_CT-GT_Sample-Exam-A-Answers_v1.0.1.pdf",
+  "sha256": "5ef0ddee9996b8864f70b12c8329755ff38b1a3aa5e91a32b5938c3c029235aa",
+  "bytes": 201688,
+  "titleDownloadId": "3634",
+  "iconDownloadId": "3634"
+ },
+ "certified-tester-gambling-industry-tester-ct-gt :: ISTQB CT-GT Syllabus v1.0 2019": {
+  "filename": "ISTQB-CT-GT_Syllabus_v1.0_2019.pdf",
+  "sha256": "d9aec5ce5ccdb28fdc6fde94cc6ac352590186b67ff14e6fa4d11d631181a3fd",
+  "bytes": 1176386,
+  "titleDownloadId": "3632",
+  "iconDownloadId": "3632"
+ },
+ "certified-tester-gambling-industry-tester-ct-gt :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-gambling-industry-tester-ct-gt :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-game-testing-ct-game :: ISTQB CT-GaMe Accreditation Guidelines v2.0": {
+  "filename": "ISTQB-CT-Game-Testing-Accreditation-Guidelines-v2.0.pdf",
+  "sha256": "50cdb898cc4438efe9dbfd2d554f70a626977bbd7a584fe9d133c30cb787ee68",
+  "bytes": 152916,
+  "titleDownloadId": "10653",
+  "iconDownloadId": "10653"
+ },
+ "certified-tester-game-testing-ct-game :: ISTQB CT-GaMe Sample Exam Answers v2.0": {
+  "filename": "ISTQB-CT-Game-Testing-Sample-Exam-Answers-v2.0.pdf",
+  "sha256": "1b9b22a1a9fc2b79bb4a0ac56102390edeb924457b89013364286a933abaf0d7",
+  "bytes": 354061,
+  "titleDownloadId": "10652",
+  "iconDownloadId": "10652"
+ },
+ "certified-tester-game-testing-ct-game :: ISTQB CT-GaMe Sample Exam Questions v2.0": {
+  "filename": "ISTQB-CT-Game-Testing-Sample-Exam-Questions-v2.0.pdf",
+  "sha256": "93db934b0a57a20844cc5328662dcb9cfe8693e4904a33bedad176545df64c35",
+  "bytes": 300804,
+  "titleDownloadId": "10651",
+  "iconDownloadId": "10651"
+ },
+ "certified-tester-game-testing-ct-game :: ISTQB CT-GaMe Syllabus v2.0": {
+  "filename": "ISTQB-CT-Game-Testing-Syllabus-v.2.0.pdf",
+  "sha256": "f50b261ffa08a06dd9dbd6d9516188e42bcc8b5124eed99bfeb9e2b62066f85f",
+  "bytes": 744883,
+  "titleDownloadId": "10646",
+  "iconDownloadId": "10646"
+ },
+ "certified-tester-game-testing-ct-game :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-game-testing-ct-game :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-game-testing-ct-game-retiring :: ISTQB CT-GaMe Accreditation Guidelines v1.0.0": {
+  "filename": "ISTQB_CT-GaMe_Accreditation-Guidelines_v1.0.0.pdf",
+  "sha256": "55115ff567cbd651bc1649e365078df655303e776101d88a05686e8dc2ad28bc",
+  "bytes": 118647,
+  "titleDownloadId": "3629",
+  "iconDownloadId": "3629"
+ },
+ "certified-tester-game-testing-ct-game-retiring :: ISTQB CT-GaMe Release Notes v1.0.1": {
+  "filename": "ISTQB_CT_GaMe_Release_Notes_v1.0.1.pdf",
+  "sha256": "5a845c193b7487be7f1369609d389a74d2e6d746298315061f215567e2a22f0b",
+  "bytes": 62913,
+  "titleDownloadId": "3628",
+  "iconDownloadId": "3628"
+ },
+ "certified-tester-game-testing-ct-game-retiring :: ISTQB CT-GaMe Sample Exam Answers v1.0.1": {
+  "filename": "ISTQB_CT-GaMe_SampleExam-Answers_v1.0.1.pdf",
+  "sha256": "f1fff5baeb1ce0f84a0d03d60ea1376108c58ca54e1f9da9f1c7daf4155e6e92",
+  "bytes": 265172,
+  "titleDownloadId": "3623",
+  "iconDownloadId": "3623"
+ },
+ "certified-tester-game-testing-ct-game-retiring :: ISTQB CT-GaMe Sample Exam v1.0.1": {
+  "filename": "ISTQB_CT-GaMe_SampleExam_v1.0.1.pdf",
+  "sha256": "322a16d6a51969f863365f3f59c042a5721d4f959dc0eb4341a81c99cc2098eb",
+  "bytes": 202242,
+  "titleDownloadId": "3622",
+  "iconDownloadId": "3622"
+ },
+ "certified-tester-game-testing-ct-game-retiring :: ISTQB CT-GaMe Syllabus v1.0.1": {
+  "filename": "ISTQB_CT_GaMe_Syllabus_v1.0.1_LtrKuyi.pdf",
+  "sha256": "63d37deedf873a0626fb5291285c5c9710f2169327e3e6ace8d29e014659e910",
+  "bytes": 832696,
+  "titleDownloadId": "3621",
+  "iconDownloadId": "3621"
+ },
+ "certified-tester-game-testing-ct-game-retiring :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-game-testing-ct-game-retiring :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-mobile-application-testing-ct-mat :: ISTQB CT-MAT Sample Exam A- Answers v1.3": {
+  "filename": "ISTQB_CT-MAT_Sample-Exam-A-Answers_v1.3.pdf",
+  "sha256": "d6dafdd14784f6a064a98e0b888f39814989be1d72534eee128e09481f0580b0",
+  "bytes": 388958,
+  "titleDownloadId": "3554",
+  "iconDownloadId": "3554"
+ },
+ "certified-tester-mobile-application-testing-ct-mat :: ISTQB CT-MAT Sample Exam A- Questions v1.3": {
+  "filename": "ISTQB_CT-MAT_Sample-Exam-A-Questions_v1.3.pdf",
+  "sha256": "c90fb5366ea4f544bdf6c78b2e795ffecd3a0f5d23360bad13fada514ee162d7",
+  "bytes": 373657,
+  "titleDownloadId": "3553",
+  "iconDownloadId": "3553"
+ },
+ "certified-tester-mobile-application-testing-ct-mat :: ISTQB CT-MAT Syllabus v1.0 2019": {
+  "filename": "ISTQB-CT-MAT_Syllabus_v1.0_2019.pdf",
+  "sha256": "b640ca59f0f38132228ba7d62e70113b0fcb4234a1d9b633cfef7c2932e6fec3",
+  "bytes": 461528,
+  "titleDownloadId": "3551",
+  "iconDownloadId": "3551"
+ },
+ "certified-tester-mobile-application-testing-ct-mat :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-mobile-application-testing-ct-mat :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3553",
+  "iconDownloadId": "3553"
+ },
+ "certified-tester-model-based-tester-ct-mbt :: ISTQB CT-MBT Syllabus v1.1": {
+  "filename": "ISTQB_CT-MBT_-_Syllabus_Version_v1.1.pdf",
+  "sha256": "5f4d9710f5677378333b3e59b05078af0a6a17aeedaa73ab3a246f83183a3b03",
+  "bytes": 619811,
+  "titleDownloadId": "3562",
+  "iconDownloadId": "3562"
+ },
+ "certified-tester-model-based-tester-ct-mbt :: ISTQB CT-MBT v1.1 Sample Exam A- Answers v1.2": {
+  "filename": "ISTQB_CT-MBT_v1.1_Sample-Exam-A-Answers_v1.2.pdf",
+  "sha256": "a14f3bc0de85cc84ab84077ac421d9a4e1b8c676eb3a8ffa654101957a583471",
+  "bytes": 314906,
+  "titleDownloadId": "3565",
+  "iconDownloadId": "3565"
+ },
+ "certified-tester-model-based-tester-ct-mbt :: ISTQB CT-MBT v1.1 Sample Exam A- Questions v1.2": {
+  "filename": "ISTQB_CT-MBT_v1.1_Sample-Exam-A-Questions_v1.2.pdf",
+  "sha256": "169d93d4d6f3b4884d8b166fa4154158b0f25e3fbc0bfc60086c36f28890811c",
+  "bytes": 486044,
+  "titleDownloadId": "3564",
+  "iconDownloadId": "3564"
+ },
+ "certified-tester-model-based-tester-ct-mbt :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-model-based-tester-ct-mbt :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-performance-testing-ct-pt :: ISTQB CT-PT Sample Exam A- Answers v1.3": {
+  "filename": "ISTQB_CT-PT_Sample-Exam-A-Answers_v1.3.pdf",
+  "sha256": "f9c83fb303e8db803a81bfb794d8b0ea4f5826eebc11ca4e1589f22b47ce1979",
+  "bytes": 427827,
+  "titleDownloadId": "3593",
+  "iconDownloadId": "3593"
+ },
+ "certified-tester-performance-testing-ct-pt :: ISTQB CT-PT Sample Exam A- Questions v1.3": {
+  "filename": "ISTQB_CT-PT_Sample-Exam-A-Questions_v1.3-1.pdf",
+  "sha256": "6b9e6da3db3b0b80d07191f455acfc3cbbb81112d923028ec9de38cf2b68b48b",
+  "bytes": 418104,
+  "titleDownloadId": "3592",
+  "iconDownloadId": "3592"
+ },
+ "certified-tester-performance-testing-ct-pt :: ISTQB CT-PT Syllabus v1.0 2018": {
+  "filename": "ISTQB-CT-PT_Syllabus_v1.0_2018.pdf",
+  "sha256": "d70a1782095d66934a4d1373eb79670de18fed4db61df3105c4436d8b52d9108",
+  "bytes": 850159,
+  "titleDownloadId": "3591",
+  "iconDownloadId": "3591"
+ },
+ "certified-tester-performance-testing-ct-pt :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-performance-testing-ct-pt :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-quality-in-devops-ct-qdo :: CT-QDO Accreditation Guidelines v1.0": {
+  "filename": "ISTQB-CT-QDO-Accreditation-Guidelines-v1.0-EN-1.pdf",
+  "sha256": "cb93a4a68bdfd9d3f90302db904cc0ca45ec6509dcc3651e75ac4d62ecd10504",
+  "bytes": 155995,
+  "titleDownloadId": "9639",
+  "iconDownloadId": "9639"
+ },
+ "certified-tester-quality-in-devops-ct-qdo :: CT-QDO Sample Exam Answers v1.0": {
+  "filename": "ISTQB-CT-QDO-Sample-Exam-Answers-v1.0-EN-1.pdf",
+  "sha256": "b3e26535157790be6db5d025831443e926cb8c8e59ffada49c0d4291b1ee87e4",
+  "bytes": 163632,
+  "titleDownloadId": "9636",
+  "iconDownloadId": "9636"
+ },
+ "certified-tester-quality-in-devops-ct-qdo :: CT-QDO Sample Exam Questions v1.0": {
+  "filename": "ISTQB-CT-QDO-Sample-Exam-Questions-v1.0-EN-1.pdf",
+  "sha256": "8df9b7aff266d56c870cb73d326e78d51326a6f2e705159d054140f628bcd5d6",
+  "bytes": 128232,
+  "titleDownloadId": "9633",
+  "iconDownloadId": "9633"
+ },
+ "certified-tester-quality-in-devops-ct-qdo :: CT-QDO Syllabus v1.0": {
+  "filename": "ISTQB-CT-QDO-Syllabus-v1.0-EN-1.pdf",
+  "sha256": "45627f415af876f8be5608fa5b985f2520a0e1796e9b3f4de9c23e5883e62309",
+  "bytes": 347228,
+  "titleDownloadId": "9630",
+  "iconDownloadId": "9630"
+ },
+ "certified-tester-quality-in-devops-ct-qdo :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-quality-in-devops-ct-qdo :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-security-test-analyst :: CT-STA Accreditation Guidelines v1.0": {
+  "filename": "ISTQB_CT_STA_v1.0_Accreditation-Guidelines.pdf",
+  "sha256": "19a03b0c58e6557c24d7d27937b47896e4754a8ca0f793b05315636c73e90ae2",
+  "bytes": 211993,
+  "titleDownloadId": "10520",
+  "iconDownloadId": "10520"
+ },
+ "certified-tester-security-test-analyst :: CT-STA Sample Exam Answers v1.0": {
+  "filename": "ISTQB_CT-STA_Sample-Exam-Answers-v1.0.pdf",
+  "sha256": "0c274dc10ab1bacb18a5fdadc6514c28a46fbb64e0b663a79392ae9e311a1631",
+  "bytes": 517297,
+  "titleDownloadId": "10708",
+  "iconDownloadId": "10708"
+ },
+ "certified-tester-security-test-analyst :: CT-STA Sample Exam Questions v1.0": {
+  "filename": "ISTQB_CT-STA_Sample-Exam-Questions-v1.0.pdf",
+  "sha256": "1aa58c4cde1eeb7a18d83c056fc3884dbe43006b7ed9a8d215207f35e386cc01",
+  "bytes": 419469,
+  "titleDownloadId": "10715",
+  "iconDownloadId": "10715"
+ },
+ "certified-tester-security-test-analyst :: CT-STA Syllabus v1.0": {
+  "filename": "ISTQB_CT_STA_Syllabus_v1.0.pdf",
+  "sha256": "96a0845b82eaf59b4730cf7d2ae8e92a5bdf2de735e5dff8413693dd095c2046",
+  "bytes": 571514,
+  "titleDownloadId": "10514",
+  "iconDownloadId": "10514"
+ },
+ "certified-tester-security-test-analyst :: ISTQB CT-STA Press Release & FAQs": {
+  "filename": "ISTQB-CT-STA-Press-Release-FAQs.pdf",
+  "sha256": "7a37781ee73fbf344ed0a3c5171bb009248364a75b67d9a1f5bfcfdf246ee45f",
+  "bytes": 69595,
+  "titleDownloadId": "10725",
+  "iconDownloadId": "10725"
+ },
+ "certified-tester-security-test-analyst :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-security-test-analyst :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-security-test-engineer :: ISTQB CT-STE Sample Exam Answers v1.0.1": {
+  "filename": "ISTQB-STE_v1.0.1_Sample-Exam-Answers.pdf",
+  "sha256": "e6a7079be75c0478c30e8d45f220b3d47cb596b3e648a76b91c447e35daa7236",
+  "bytes": 264048,
+  "titleDownloadId": "5106",
+  "iconDownloadId": "5106"
+ },
+ "certified-tester-security-test-engineer :: ISTQB CT-STE Sample Exam Questions v1.0.1": {
+  "filename": "ISTQB-STE_v1.0.1-Sample-Exam-Questions.pdf",
+  "sha256": "a8590d4dd5bbdc596f3d08b7732d2e9f1fb03b8911eaf362e9bf6a0e84c962e8",
+  "bytes": 527398,
+  "titleDownloadId": "5109",
+  "iconDownloadId": "5109"
+ },
+ "certified-tester-security-test-engineer :: ISTQB CT-STE Syllabus v1.0.1": {
+  "filename": "ISTQB_STE_v1.0.1-Syllabus.pdf",
+  "sha256": "40ef467ea841f3e1ece6d9d02179f62481718062b2db3e11e1668336d883b9d9",
+  "bytes": 1185058,
+  "titleDownloadId": "5103",
+  "iconDownloadId": "5103"
+ },
+ "certified-tester-security-test-engineer :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-security-test-engineer :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-security-tester-ct-sec :: ISTQB CT-SEC Sample Exam A- Answers v1.1": {
+  "filename": "ISTQB_CT-SEC_Sample-Exam-A-Answers_v1.1.pdf",
+  "sha256": "0397931b48dc5986cd1e1c72d5e25fbaef3484049a407840ecc6c28a63d087b1",
+  "bytes": 430842,
+  "titleDownloadId": "3602",
+  "iconDownloadId": "3602"
+ },
+ "certified-tester-security-tester-ct-sec :: ISTQB CT-SEC Sample Exam A- Questions v1.1": {
+  "filename": "ISTQB_CT-SEC_Sample-Exam-A-Questions_v1.1.pdf",
+  "sha256": "2a163db0e767e609e065da6cfffccfe715e92d5108690f3510472c097cfa25ea",
+  "bytes": 446012,
+  "titleDownloadId": "3600",
+  "iconDownloadId": "3600"
+ },
+ "certified-tester-security-tester-ct-sec :: ISTQB CT-SEC Syllabus v1.0 2016": {
+  "filename": "ISTQB-CT-SEC_Syllabus_v1.0_2016.pdf",
+  "sha256": "33d5b01d5fca7a6aec4bb830bb79ef7155a78e8c338413a169ddf95712d2018f",
+  "bytes": 1783360,
+  "titleDownloadId": "3599",
+  "iconDownloadId": "3599"
+ },
+ "certified-tester-security-tester-ct-sec :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-security-tester-ct-sec :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-test-automation-strategy-ct-tas :: ISTQB CT-TAS Accreditation Guidelines v1.0": {
+  "filename": "ISTQB_CT-TAS_Accreditation_Guidelines_v1.0.pdf",
+  "sha256": "9e88786ec330ec1f10152e053a4770f49f884abc76ecc65b880b9cf346df0900",
+  "bytes": 170987,
+  "titleDownloadId": "3576",
+  "iconDownloadId": "3576"
+ },
+ "certified-tester-test-automation-strategy-ct-tas :: ISTQB CT-TAS Sample Exam Answers_v1.2": {
+  "filename": "ISTQB_CT-TAS_Sample_Exam_Answers_v1.2.pdf",
+  "sha256": "acbe8ec43d3c3d493c31a17608dbc37b78ebce002c0ed52fdee84873c440e365",
+  "bytes": 388218,
+  "titleDownloadId": "3573",
+  "iconDownloadId": "3573"
+ },
+ "certified-tester-test-automation-strategy-ct-tas :: ISTQB CT-TAS Sample Exam Questions v1.2": {
+  "filename": "ISTQB_CT-TAS_Sample_Exam_Questions_v1.2.pdf",
+  "sha256": "293885ed262af8db01a2d7df0ff245d90ace7f93283b4de31061b1d34b6e5f2a",
+  "bytes": 317067,
+  "titleDownloadId": "3572",
+  "iconDownloadId": "3572"
+ },
+ "certified-tester-test-automation-strategy-ct-tas :: ISTQB CT-TAS Syllabus v1.0": {
+  "filename": "ISTQB_CT-TAS_Syllabus_v1.0.pdf",
+  "sha256": "252899112b216f7aa892b920ad0fe873cc17ed573ae5aa3509680a6c8271bb22",
+  "bytes": 809051,
+  "titleDownloadId": "3571",
+  "iconDownloadId": "3571"
+ },
+ "certified-tester-test-automation-strategy-ct-tas :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-test-automation-strategy-ct-tas :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-usability-testing-ct-ut :: ISTQB CT-UT Accreditation Guidelines v2.0": {
+  "filename": "ISTQB_CT-UT_Accreditation-Guidelines_GA_v2.0.pdf",
+  "sha256": "7e45a55848116106836539cf289722f1d86a3d8f8670c6cb33363209a90d5ff7",
+  "bytes": 180288,
+  "titleDownloadId": "10638",
+  "iconDownloadId": "10638"
+ },
+ "certified-tester-usability-testing-ct-ut :: ISTQB CT-UT Press Release & FAQs": {
+  "filename": "ISTQB-CT-UT-Press-Release-FAQs.pdf",
+  "sha256": "cca030d8d4dd47f0f26fca02dbaa84d1ba364eed478e69a2d95a6d46660b0479",
+  "bytes": 56367,
+  "titleDownloadId": "10730",
+  "iconDownloadId": "10730"
+ },
+ "certified-tester-usability-testing-ct-ut :: ISTQB CT-UT Sample Exam Answers v2.0": {
+  "filename": "ISTQB_CT-UT_Sample-Exam-Answers_GA_v2.0.pdf",
+  "sha256": "c86a0fc751b7c5f4e559be97755ac78ba14028aa492cd9fd6f5f0130abaa364c",
+  "bytes": 278825,
+  "titleDownloadId": "10634",
+  "iconDownloadId": "10634"
+ },
+ "certified-tester-usability-testing-ct-ut :: ISTQB CT-UT Sample Exam Questions v2.0": {
+  "filename": "ISTQB_CT-UT_Sample-Exam-Questions_GA_v2.0.pdf",
+  "sha256": "a160478770847b389ba735574a4b2773c39706cd91fdeb0787d11d4656f88d22",
+  "bytes": 357975,
+  "titleDownloadId": "10636",
+  "iconDownloadId": "10636"
+ },
+ "certified-tester-usability-testing-ct-ut :: ISTQB CT-UT Syllabus v2.0": {
+  "filename": "ISTQB_CT-UT_Syllabus_GA_v2.0.pdf",
+  "sha256": "bbd6c041b0f4b8405296613011d6388c3afdd7c04f1287263b3e7ab4dd7ddb72",
+  "bytes": 979013,
+  "titleDownloadId": "10629",
+  "iconDownloadId": "10629"
+ },
+ "certified-tester-usability-testing-ct-ut :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-usability-testing-ct-ut :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-usability-testing-ct-ut-v1-retiring :: ISTQB CT-UT Sample Exam A- Answers v1.2": {
+  "filename": "ISTQB_CT-UT_Sample-Exam-A-Answers_v1.2.pdf",
+  "sha256": "8c23a8b183dbd879d2b9f97834c778b03770534c8bd81ab1e75071a8d043e640",
+  "bytes": 443083,
+  "titleDownloadId": "3609",
+  "iconDownloadId": "3609"
+ },
+ "certified-tester-usability-testing-ct-ut-v1-retiring :: ISTQB CT-UT Syllabus v1.0 2018": {
+  "filename": "ISTQB-CT-UT_Syllabus_v1.0_2018.pdf",
+  "sha256": "869db3607f598c005926c5d02fb55249c912644065d2d6be662f46f643b2bd0f",
+  "bytes": 486506,
+  "titleDownloadId": "3607",
+  "iconDownloadId": "3607"
+ },
+ "certified-tester-usability-testing-ct-ut-v1-retiring :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "certified-tester-usability-testing-ct-ut-v1-retiring :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ },
+ "certified-tester-usability-testing-ct-ut-v1-retiring :: ISTQB_CT-UT_Sample-Exam-A-Questions_v1.2": {
+  "filename": "ISTQB_CT-UT_Sample-Exam-A-Questions_v1.2.pdf",
+  "sha256": "862863a93c5a8d74311b94cc69e5ef24691e0754228358e8f23a16b70faaccc9",
+  "bytes": 413643,
+  "titleDownloadId": "3608",
+  "iconDownloadId": "3608"
+ },
+ "gen-ai :: CT-GenAI – Accredition Guidelines v1.0": {
+  "filename": "CT-GenAI-Accredition-Guidelines-v1.0-1.pdf",
+  "sha256": "a79040a858261381c5179652a06198bb8f94e8073b045911583c8185d61db53c",
+  "bytes": 208566,
+  "titleDownloadId": "6305",
+  "iconDownloadId": null
+ },
+ "gen-ai :: CT-GenAI – Syllabus v1.1": {
+  "filename": "ISTQB-CT-GenAI-Syllabus-v1.1.pdf",
+  "sha256": "b507d433eee2bcb9914321785e22cbf201ab215df003dbeb7f75ec93e9945b86",
+  "bytes": 939799,
+  "titleDownloadId": "6295",
+  "iconDownloadId": "6295"
+ },
+ "gen-ai :: CT-GenAI Release Notes v1.1": {
+  "filename": "ISTQB-CT-GenAI_v1.1_Release_Notes.pdf",
+  "sha256": "37a52ba8adb70a768ed9dac671485ae41d1a9360c387a58c6b8d7424ed30dc88",
+  "bytes": 79041,
+  "titleDownloadId": "9550",
+  "iconDownloadId": null
+ },
+ "gen-ai :: CT-GenAI Sample Exam A Answers v1.1": {
+  "filename": "ISTQB-CT-GenAI_Sample-Exam-A-Answers_v1.1.pdf",
+  "sha256": "df97bdcaa378b483a66ebba0fb4f4e5846557a7fc493746ca6289d072f10fd2f",
+  "bytes": 580046,
+  "titleDownloadId": "6301",
+  "iconDownloadId": null
+ },
+ "gen-ai :: CT-GenAI Sample Exam A Questions v1.1": {
+  "filename": "ISTQB-CT-GenAI_Sample-Exam-A-Questions_v1.1.pdf",
+  "sha256": "4e4c0d1fd5528c394f93dc48779f8690cebe989447f86a405fe815d14a17ae7e",
+  "bytes": 375715,
+  "titleDownloadId": "6309",
+  "iconDownloadId": null
+ },
+ "gen-ai :: ISTQB Exam Structures & Rules Tables v1.21": {
+  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
+  "bytes": 252273,
+  "titleDownloadId": "3832",
+  "iconDownloadId": "3832"
+ },
+ "gen-ai :: ISTQB Exam Structures and Rules v1.2": {
+  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
+  "bytes": 113883,
+  "titleDownloadId": "3829",
+  "iconDownloadId": "3829"
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "baseUrl": "https://staging.istqbdev.cloud",
+  "baseline": "src/data/materials-baseline.dev.json",
+  "paths": {
+    "certified-tester-acceptance-testing-ct-act": "certified-tester-acceptance-testing"
+  },
+  "absent": [
+    "certified-tester-acceptance-testing"
+  ]
+}
