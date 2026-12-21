@@ -62,6 +62,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
+      - name: Check that the site is reachable
+        id: reachable
+        run: bash ../scripts/check-site-reachable.sh ${{ matrix.environment == 'production' && 'https://istqb.org' || 'https://staging.istqbdev.cloud' }}
+
       - name: Setup Node
         uses: actions/setup-node@v6
         with:
@@ -116,6 +120,7 @@ jobs:
         env:
           ENVIRONMENT: ${{ matrix.environment }}
           JOB_STATUS: ${{ job.status }}
+          SITE_PROBLEM: ${{ steps.reachable.outputs.problem }}
           EVENT: ${{ github.event_name }}
           REF: ${{ github.ref_name }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

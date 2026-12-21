@@ -10,7 +10,8 @@
  *        previous/status.json (downloaded from the previous run) when that file exists.
  *
  * Env: ENVIRONMENT (production|staging), JOB_STATUS (success|failure|cancelled),
- *      RUN_URL, EVENT (schedule|push|workflow_dispatch), REF (branch name), TEST_SCOPE (full|no-documents|site-health).
+ *      RUN_URL, EVENT (schedule|push|workflow_dispatch), REF (branch name), TEST_SCOPE (full|no-documents|site-health),
+ *      SITE_PROBLEM (message of scripts/check-site-reachable.sh, empty when the site was reachable).
  */
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
@@ -133,7 +134,9 @@ const details = [];
 
 if (!existsSync('results.json')) {
   icon = ':x:';
-  headline = `the run ${jobStatus === 'cancelled' ? 'was cancelled' : 'failed'} before the tests produced results (install, typecheck or site outage)`;
+  headline = process.env.SITE_PROBLEM
+    ? escape(process.env.SITE_PROBLEM)
+    : `the run ${jobStatus === 'cancelled' ? 'was cancelled' : 'failed'} before the tests produced results (install, typecheck or site outage)`;
 } else {
   const tests = collect(JSON.parse(readFileSync('results.json', 'utf8')));
   writeFileSync(STATUS_FILE, JSON.stringify({ environment: env, runUrl, tests }, null, 1) + '\n');
