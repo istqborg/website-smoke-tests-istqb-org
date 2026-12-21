@@ -7,9 +7,9 @@
  * (used as the "hist" baseline in the comparison report) and drops anything
  * older. No archive is kept.
  *
- * The workflow runs every 6 hours (4x/day) with 3 iterations per run, so
- * 14 days ≈ 56 runs ≈ ~170 samples per page and environment: enough for a
- * stable average, short enough to reflect recent changes in a week or two.
+ * The workflow runs once a day with 3 iterations per run, so 21 days ≈ 21 runs
+ * ≈ 63 samples per page and environment (plus pushes and manual runs): enough for a
+ * stable average, short enough to reflect recent changes in two or three weeks.
  *
  * Override with PERF_HISTORY_RETENTION_DAYS if needed.
  */
@@ -18,7 +18,7 @@ const fs = require('fs');
 const path = require('path');
 
 const HISTORY_DIR = '.performance-history';
-const DEFAULT_RETENTION_DAYS = 14;
+const DEFAULT_RETENTION_DAYS = 21;
 const RETENTION_DAYS = Number(process.env.PERF_HISTORY_RETENTION_DAYS) || DEFAULT_RETENTION_DAYS;
 
 function cleanupEnvironment(environment) {

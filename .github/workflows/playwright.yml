@@ -1,11 +1,15 @@
 name: Playwright Certification Pages Tests
 
 # Checks the certification pages and every document they offer (istqb-playwright-tests/).
-# Each run downloads ~230 documents per environment, so it runs weekly, not with every Cypress run.
+# A full run downloads ~230 documents per environment, so it runs weekly, not with every Cypress run.
+# Every evening, and after a push to main, the same pages are checked without downloading the documents
+# (TEST_SCOPE=no-documents).
 on:
   schedule:
-    # Mondays at 05:00 UTC, both environments
-    - cron: '0 5 * * 1'
+    # Every evening at 18:17 UTC, both environments, no document downloads
+    - cron: '17 18 * * *'
+    # Full scan with all documents: Saturdays at 09:17 UTC, both environments (TEST_SCOPE below compares this exact string)
+    - cron: '17 9 * * 6'
   workflow_dispatch:
     inputs:
       environment:
@@ -16,13 +20,24 @@ on:
           - staging
           - both
         default: production
+      scope:
+        description: 'Tests to run'
+        type: choice
+        options:
+          - full
+          - no-documents
+          - site-health
+        default: full
+  push:
+    branches: [ main ]
   pull_request:
-    paths:
-      - 'istqb-playwright-tests/**'
-      - '.github/workflows/playwright.yml'
 
 env:
   NODE_VERSION: '24'
+
+permissions:
+  contents: read
+  actions: read # download the previous run's test statuses
 
 jobs:
   playwright:
@@ -40,6 +55,8 @@ jobs:
       CI: 'true'
       # config/targets/prod.json -> https://istqb.org, config/targets/dev.json -> https://staging.istqbdev.cloud
       TARGET_ENV: ${{ matrix.environment == 'production' && 'prod' || 'dev' }}
+      # Manual run: as chosen. Pull request and Saturday schedule: full. Evening schedule and push to main: no-documents.
+      TEST_SCOPE: ${{ inputs.scope || ((github.event_name == 'pull_request' || github.event.schedule == '17 9 * * 6') && 'full') || 'no-documents' }}
 
     steps:
       - name: Checkout
@@ -77,7 +94,23 @@ jobs:
           retention-days: 14
           if-no-files-found: ignore
 
-      # Summary after every scheduled or manual run, success or failure (not for pull requests)
+      # The Slack summary lists what changed since the last run on main with the same scope
+      - name: Download previous test statuses
+        if: always() && github.event_name != 'pull_request'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT: playwright-status-${{ env.TEST_SCOPE }}-${{ matrix.environment }}
+        run: |
+          for id in $(gh run list --repo "$GITHUB_REPOSITORY" --workflow playwright.yml --branch main --status completed --limit 40 --json databaseId --jq '.[].databaseId'); do
+            if [ "$id" != "$GITHUB_RUN_ID" ] && gh run download "$id" --repo "$GITHUB_REPOSITORY" --name "$ARTIFACT" --dir previous 2>/dev/null; then
+              echo "Comparing with run $id"
+              exit 0
+            fi
+          done
+          echo "No previous test statuses found"
+
+      # Summary after every run, success or failure (not for pull requests)
       - name: Build Slack summary
         if: always() && github.event_name != 'pull_request'
         env:
@@ -87,6 +120,16 @@ jobs:
           REF: ${{ github.ref_name }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: node scripts/slack-summary.mjs > slack-payload.json
+
+      - name: Upload test statuses
+        if: always() && github.event_name != 'pull_request'
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-status-${{ env.TEST_SCOPE }}-${{ matrix.environment }}
+          path: istqb-playwright-tests/status.json
+          retention-days: 90
+          if-no-files-found: ignore
 
       - name: Send Slack Notification
         if: always() && github.event_name != 'pull_request'

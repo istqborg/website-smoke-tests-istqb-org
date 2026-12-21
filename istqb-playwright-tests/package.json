@@ -6,6 +6,8 @@
   "scripts": {
     "test": "playwright test",
     "test:dev": "TARGET_ENV=dev playwright test",
+    "test:no-documents": "TEST_SCOPE=no-documents playwright test",
+    "test:site-health": "TEST_SCOPE=site-health playwright test",
     "baseline:update": "node scripts/update-baseline.mjs",
     "typecheck": "tsc --noEmit"
   },

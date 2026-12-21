@@ -6,7 +6,7 @@ Cypress-based end-to-end smoke tests for ISTQB.org with performance comparison b
 > **This repository is intentionally public. Do not change its visibility to private.**
 >
 > - It is a fork of a public repository, and GitHub does not allow forks of public repositories to be made private.
-> - Public repositories get GitHub-hosted Actions runners for free. In a private repository every run would be billed against the `istqborg` organization's shared Actions minutes. Each run takes about 13 billable minutes, and the schedule runs every 6 hours, so this repository alone would use about 1,500+ minutes per month. Using up that pool could stop Actions in all private `istqborg` repositories.
+> - Public repositories get GitHub-hosted Actions runners for free. In a private repository every run would be billed against the `istqborg` organization's shared Actions minutes. The Cypress runs alone take about 13 billable minutes each and run every day and on every pull request, with the Playwright runs on top. Using up that pool could stop Actions in all private `istqborg` repositories.
 > - Because the repository is public, never commit credentials, tokens or other confidential data. Keep them in GitHub Actions secrets, such as `CYPRESS_RECORD_KEY` and `SLACK_WEBHOOK_URL`.
 
 ## Features
@@ -58,10 +58,15 @@ npm ci
 npx playwright install chromium
 npm test            # production, https://istqb.org
 npm run test:dev    # staging, https://staging.istqbdev.cloud
+npm run test:no-documents  # all pages, no document downloads
+npm run test:site-health   # site health checks only
 ```
 
-- Runs in its own workflow, [`playwright.yml`](.github/workflows/playwright.yml): every Monday at 05:00 UTC (both environments), on pull requests that change the folder, and manually from the Actions tab with a choice of `production`, `staging` or `both`.
-- Every scheduled or manual run sends a Slack summary per environment (passed, known issues, new failures, known issues that now pass) through `SLACK_WEBHOOK_URL`; pull request runs do not.
+- Runs in its own workflow, [`playwright.yml`](.github/workflows/playwright.yml), see [Schedule](#schedule). `TEST_SCOPE` selects how much is checked:
+  - `full` (default): everything, including a download of every document (~230 per environment).
+  - `no-documents`: every page is opened and its list of materials, the certification list and site health are checked, but nothing is downloaded (190 of the 657 production tests).
+  - `site-health`: only the 9 site health checks.
+- Every run except pull request runs sends a Slack summary per environment through `SLACK_WEBHOOK_URL`. It lists by name every new failure, skipped test (with the reason), known issue and flaky test, and compares the run with the previous one of the same scope on `main`: tests that changed status, disappeared or are new. A run with skipped tests is marked with a warning, because those checks did not happen.
 - Problems already reported on the site are listed in `src/data/known-issues.ts` with their GitHub issue; those tests are expected to fail, so the run is red only for new problems.
 - After a deliberate document update on the site, accept it with `npm run baseline:update -- --page <slug>` (see `tests.md`, "Maintenance in this repository").
 
@@ -127,7 +132,7 @@ After running tests, performance reports are generated in `cypress/results/`:
 - `PERFORMANCE_REPORT.md` - Human-readable markdown report
 - `SLACK_BLOCKS.json` - Slack Block Kit payload for notifications
 
-Historical data is stored in `.performance-history/` and committed back to the repo after each run (rolling 14-day window, older data is deleted).
+Historical data is stored in `.performance-history/` and committed back to the repo after each run (rolling 21-day window, older data is deleted).
 
 ### Sample Report Format
 
@@ -146,13 +151,26 @@ Sample Size         3 x       18 x       3 x        18 x
 
 ## GitHub Actions Workflow
 
-There are two workflows: `cypress.yml` (smoke and performance tests, described below) and `playwright.yml` (certification pages, weekly and on demand, see [Certification Pages Tests](#certification-pages-tests-playwright)).
+There are two workflows: `cypress.yml` (smoke and performance tests, described below) and `playwright.yml` (certification pages, see [Certification Pages Tests](#certification-pages-tests-playwright)).
+
+### Schedule
+
+| When | Cypress | Playwright |
+| --- | --- | --- |
+| Every morning, 05:17 UTC | staging and production | |
+| Every evening, 18:17 UTC | | both environments, `no-documents` |
+| Saturday, 09:17 UTC | | both environments, `full` |
+| Every pull request | staging and production | both environments, `full` |
+| Push to `main` | staging and production | both environments, `no-documents` |
+| Manually (Actions tab) | `both`, `production` or `staging` | `production`, `staging` or `both`, and `full`, `no-documents` or `site-health` |
+
+GitHub can start scheduled runs late. The performance history commits that the workflow pushes to `main` do not start new runs.
 
 The Cypress pipeline runs automatically on:
 - Push to `main` branch
 - Pull requests
-- Every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)
-- Manual workflow dispatch
+- Every morning (05:17 UTC)
+- Manual workflow dispatch, for one environment or both (the performance comparison and its Slack message need both)
 
 ### Workflow Jobs
 
@@ -199,11 +217,11 @@ The workflow sends performance test results to Slack with:
 │   └── results/                             # Generated performance reports (gitignored)
 ├── .performance-history/                    # Historical performance data (committed)
 ├── scripts/
-│   └── cleanup-performance-history.js       # Keeps last 14 days, deletes older data
+│   └── cleanup-performance-history.js       # Keeps last 21 days, deletes older data
 ├── .github/
 │   └── workflows/
 │       ├── cypress.yml                      # CI/CD pipeline (Cypress)
-│       └── playwright.yml                   # Certification pages tests (Playwright, weekly)
+│       └── playwright.yml                   # Certification pages tests (Playwright)
 ├── istqb-playwright-tests/                  # Playwright project (own package.json, see tests.md)
 ├── cypress.config.js                        # Cypress configuration
 └── package.json                             # Project dependencies and scripts
