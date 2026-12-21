@@ -217,6 +217,7 @@ The workflow sends performance test results to Slack with:
 │   └── results/                             # Generated performance reports (gitignored)
 ├── .performance-history/                    # Historical performance data (committed)
 ├── scripts/
+│   ├── check-site-reachable.sh              # Fails fast when a runner cannot connect to the site
 │   └── cleanup-performance-history.js       # Keeps last 21 days, deletes older data
 ├── .github/
 │   └── workflows/
@@ -290,6 +291,9 @@ Running the staging or production specs locally appends metrics to `.performance
 ```bash
 git restore .performance-history/
 ```
+
+### Site Not Reachable From a Runner
+Before the tests both workflows check that the site answers ([`scripts/check-site-reachable.sh`](scripts/check-site-reachable.sh), three attempts, about a minute at most). "Site not reachable" means that this runner could not connect at all and no test ran; it says nothing about the pages. When other runs of the same workflow reached the site, the server or its firewall probably drops connections from some GitHub addresses: give the IP address and time from the error message to the site's administrators. "Re-run failed jobs" gets a new runner with another address.
 
 ### GitHub Actions Failures
 Check that the `CYPRESS_RECORD_KEY` secret is properly configured in your repository settings.
