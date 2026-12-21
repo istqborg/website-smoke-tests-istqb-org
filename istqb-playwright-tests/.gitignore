@@ -5,3 +5,5 @@ playwright-report
 .DS_Store
 results.json
 slack-payload.json
+status.json
+previous

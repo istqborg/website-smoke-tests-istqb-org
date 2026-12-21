@@ -1,12 +1,15 @@
 import { defineConfig, devices } from '@playwright/test';
+import { DOCUMENT_TESTS, testScope } from './src/env/scope';
 import { currentTarget, resolveBaseUrl } from './src/env/targets';
 
 const target = currentTarget();
 const BASE_URL = resolveBaseUrl(target);
 const isCI = !!process.env.CI;
+const scope = testScope();
 
 export default defineConfig({
-  globalSetup: './src/scan/global-setup.ts',
+  ...(scope === 'site-health' ? { testMatch: '**/site-health/**/*.spec.ts' } : { globalSetup: './src/scan/global-setup.ts' }),
+  ...(scope === 'no-documents' ? { grepInvert: DOCUMENT_TESTS } : {}),
   testDir: './tests',
   fullyParallel: true,
   forbidOnly: isCI,

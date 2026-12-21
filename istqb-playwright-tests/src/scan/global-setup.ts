@@ -6,6 +6,7 @@ import { CertificationPage } from '../pages/CertificationPage';
 import { fetchDownload, isPdf, type DownloadCheck } from '../support/downloads';
 import { isSyllabus } from '../support/documents';
 import { rowKey } from '../support/materials';
+import { testScope } from '../env/scope';
 import { resolveBaseUrl } from '../env/targets';
 import { plannedTests, scanPlan } from './selection';
 import { loadScan, saveScan, currentRunKey, SCAN_DIR, type ScanFile, type ScanRow, type ScanFetch } from './scan-file';
@@ -49,6 +50,7 @@ export default async function globalSetup(): Promise<void> {
     return;
   }
 
+  const downloadDocuments = testScope() !== 'no-documents';
   const runKey = currentRunKey();
   const cached = loadScan();
   const scan: ScanFile =
@@ -56,7 +58,7 @@ export default async function globalSetup(): Promise<void> {
 
   const todo = pendingScanEntries(plan.values(), scan);
   console.log(
-    `scan: ${plan.size} page(s) selected, ${todo.length} to fetch.`,
+    `scan: ${plan.size} page(s) selected, ${todo.length} to fetch${downloadDocuments ? '' : ', documents are not downloaded'}.`,
   );
 
   const selectedSlugs = [...plan.values()].map(({ cert }) => cert.slug);
@@ -137,7 +139,8 @@ export default async function globalSetup(): Promise<void> {
               icon: null,
             };
             target.rows.push(scanRow);
-            const wanted = direct(row.label) || /sample[-\s_]exam/i.test(row.label) && selectedSampleFamilies.has(sampleFamily(row.label));
+            const wanted = downloadDocuments &&
+              (direct(row.label) || /sample[-\s_]exam/i.test(row.label) && selectedSampleFamilies.has(sampleFamily(row.label)));
             if (wanted) {
               scanRow.title = await document(row.textHref, row.label);
               if (isSyllabus(row.label) && scanRow.title.document) {
