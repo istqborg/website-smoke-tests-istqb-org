@@ -11,7 +11,8 @@
  *
  * Env: ENVIRONMENT (production|staging), JOB_STATUS (success|failure|cancelled),
  *      RUN_URL, EVENT (schedule|push|workflow_dispatch), REF (branch name), TEST_SCOPE (full|no-documents|site-health),
- *      SITE_PROBLEM (message of scripts/check-site-reachable.sh, empty when the site was reachable).
+ *      SITE_PROBLEM (message of scripts/check-site-reachable.sh, empty when the site was reachable),
+ *      RUN_ATTEMPT (github.run_attempt; on the first attempt an unreachable site is re-run automatically).
  */
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
@@ -135,7 +136,10 @@ const details = [];
 if (!existsSync('results.json')) {
   icon = ':x:';
   headline = process.env.SITE_PROBLEM
-    ? escape(process.env.SITE_PROBLEM)
+    ? escape(process.env.SITE_PROBLEM) +
+      (process.env.RUN_ATTEMPT === '1'
+        ? ' The job is re-run once automatically unless another job failed for a different reason.'
+        : '')
     : `the run ${jobStatus === 'cancelled' ? 'was cancelled' : 'failed'} before the tests produced results (install, typecheck or site outage)`;
 } else {
   const tests = collect(JSON.parse(readFileSync('results.json', 'utf8')));
