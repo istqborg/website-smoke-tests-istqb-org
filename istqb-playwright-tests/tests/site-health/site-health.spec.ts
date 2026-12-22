@@ -4,7 +4,7 @@ const NOT_PUBLIC = [401, 403, 404, 410];
 
 const TEST_PAGES = ['/test/', '/plugin-test/', '/test-cert/', '/checkout-5/', '/partner-program/find-a-partner-demo/'];
 
-const TEST_PARTNERS = [/^superpartnertest$/i, /^abcd test$/i];
+const PARTNER_SITEMAPS = [/partners-sitemap\d*\.xml/, /at_biz_dir-sitemap/];
 
 const DIRECTORY_PAGES = ['/member-boards/', '/exam-providers/', '/training-providers/'];
 
@@ -37,13 +37,16 @@ test.describe('site health', () => {
   test('every partner page in the sitemap resolves', async ({ request }) => {
     test.setTimeout(180_000);
     const index = await (await request.get('/sitemap_index.xml')).text();
-    const sitemaps = [...index.matchAll(/<loc>([^<]*at_biz_dir-sitemap[^<]*)<\/loc>/g)].map((m) => m[1]!);
+    const sitemaps = [...index.matchAll(/<loc>([^<]+)<\/loc>/g)]
+      .map((m) => m[1]!)
+      .filter((loc) => PARTNER_SITEMAPS.some((re) => re.test(loc)));
+    expect(sitemaps.length, 'partner sitemap is missing from /sitemap_index.xml (expected partners-sitemap*.xml)').toBeGreaterThan(0);
     const urls: string[] = [];
     for (const sitemap of sitemaps) {
       const xml = await (await request.get(sitemap)).text();
       urls.push(...[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]!));
     }
-    test.skip(urls.length === 0, 'no partner sitemap on this site');
+    expect(urls.length, `partner sitemaps list no pages: ${sitemaps.join(', ')}`).toBeGreaterThan(0);
     const dead: string[] = [];
     for (let i = 0; i < urls.length; i += 4) {
       await Promise.all(
@@ -57,19 +60,13 @@ test.describe('site health', () => {
     expect(dead, `partner URLs in the sitemap that do not resolve (of ${urls.length})`).toEqual([]);
   });
 
-  test('partner data is production data', async ({ request }) => {
-    const response = await request.get('/wp-json/istqb/v1/partners');
-    test.skip(response.status() === 404, 'no partners API on this site');
-    test.skip(NOT_PUBLIC.includes(response.status()), `partners API is not public (HTTP ${response.status()}), data cannot be checked`);
-    expect(response.status(), 'partners API answers').toBe(200);
-    const body = (await response.json()) as { source?: string; partners?: { company_name?: string }[] };
-    const testEntries = (body.partners ?? [])
-      .map((p) => p.company_name ?? '')
-      .filter((name) => TEST_PARTNERS.some((re) => re.test(name.trim())));
-    expect({ source: body.source ?? null, testEntries }, 'partner data source and test entries').toEqual({
-      source: expect.not.stringMatching(/staging/i),
-      testEntries: [],
-    });
+  test('partner data API is not public', async ({ request }) => {
+    // Only administrators may read the full partner list (it holds partner e-mail addresses).
+    const status = (await request.get('/wp-json/istqb/v1/partners')).status();
+    expect(
+      [401, 403],
+      `/wp-json/istqb/v1/partners answered HTTP ${status} without login: partner data, including e-mail addresses, is publicly accessible`,
+    ).toContain(status);
   });
 
   test('directory pages carry no hidden backend payload', async ({ request }) => {

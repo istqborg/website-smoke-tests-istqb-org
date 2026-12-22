@@ -34,7 +34,7 @@ Outputs:
 This document describes every automated test of the package: what it does, what it checks and what a failure means for a visitor or an editor of the site.
 
 - Site under test: https://istqb.org (PROD, the default). The same tests can run against https://staging.istqbdev.cloud (DEV, staging) with `TARGET_ENV=dev`.
-- Covered: (1) every certification page under /certifications/ and the documents offered in its "Download Materials" section: page structure, each document's title link and icon link, file identity and file content; (2) documents that many pages share; (3) the list of certifications against the live /certifications/ index and the sitemap; (4) site health checks (exposed files, error pages, diagnostic routes, partner data, JavaScript errors, test pages, caching).
+- Covered: (1) every certification page under /certifications/ and the documents offered in its "Download Materials" section: page structure, each document's title link and icon link, file identity and file content; (2) documents that many pages share; (3) the list of certifications against the live /certifications/ index and the sitemap; (4) site health checks (exposed files, error pages, diagnostic routes, partner sitemap, partner data API, JavaScript errors, test pages, caching).
 - Not covered: whether a PDF opens in the browser tab or is forced to download, the language of document content, and anything outside the pages and URLs named here.
 
 The inventory in the appendix comes from `npx playwright test --list`.
@@ -372,10 +372,10 @@ Steps: GET `/qa-site-health-missing-{timestamp}/` and `/?p=999999999`, no redire
 Steps: GET `/wp-json/istqb/v1/diagnostics`, `cache-status`, `cache-status-pim` and `test`. Check: each answers 401, 403, 404 or 410. Failure: a backend diagnostic route is open to anyone without login.
 
 ### TC-15 every partner page in the sitemap resolves
-Steps: read /sitemap_index.xml; take sitemaps whose address contains `at_biz_dir-sitemap`; collect all page URLs from them; if none, the test is skipped ("no partner sitemap on this site"); otherwise send HEAD to each URL, four at a time (redirects followed, 180 second limit for this test). Check: every URL answers below 400. Failure: visitors and search engines reach dead partner pages; the paths and statuses are listed.
+Steps: read /sitemap_index.xml; take sitemaps whose address matches `partners-sitemap{n}.xml` (the older name `at_biz_dir-sitemap` is still accepted); collect all page URLs from them; then send HEAD to each URL, four at a time (redirects followed, 180 second limit for this test). Checks: at least one partner sitemap is listed in /sitemap_index.xml and it lists at least one page; every URL answers below 400. Failure: the partner sitemap disappeared from /sitemap_index.xml (or is empty), or visitors and search engines reach dead partner pages; the paths and statuses are listed.
 
-### TC-16 partner data is production data
-Steps: GET /wp-json/istqb/v1/partners; skipped when the site answers 404 (no partners API). Checks: HTTP 200; the `source` field does not contain "staging"; no partner company name equals "SuperPartnerTest" or "ABCD Test" (trimmed, any case). Contact names and emails in the data are not checked. Failure: staging data or test partners are served publicly.
+### TC-16 partner data API is not public
+Steps: GET /wp-json/istqb/v1/partners without login. Check: the status is 401 or 403. Only administrators may read the full partner list, so that nobody can harvest all partner e-mail addresses (confirmed by the site administrator on 21.12.2026; the site answers 401 `rest_forbidden`). Failure: any other status, in particular 200, means partner data, including e-mail addresses, is publicly accessible.
 
 ### TC-17 directory pages carry no hidden backend payload
 Steps: GET /member-boards/, /exam-providers/ and /training-providers/. Checks: each page HTML is at most 1024 KB and does not contain the text `GetTrainingProviderListResponse`. Failure: a raw backend response is embedded in the page, making it slow and heavy for visitors.
@@ -1243,7 +1243,7 @@ Describe block: site health
 - TC-13: site health › a page that does not exist answers 404
 - TC-14: site health › diagnostic endpoints require authentication
 - TC-15: site health › every partner page in the sitemap resolves
-- TC-16: site health › partner data is production data
+- TC-16: site health › partner data API is not public
 - TC-17: site health › directory pages carry no hidden backend payload
 - TC-18: site health › key pages load without JavaScript errors
 - TC-19: site health › test pages are not published
