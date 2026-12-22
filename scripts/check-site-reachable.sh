@@ -12,6 +12,11 @@ set -uo pipefail
 url="${1:?usage: check-site-reachable.sh <url>}"
 attempts=3
 
+# The address helps the site's administrators to find dropped connections in their logs. It is logged
+# for successful checks too, to compare the addresses that connect with those that do not.
+ip=$(curl --silent --max-time 10 https://checkip.amazonaws.com || true)
+echo "Runner IP address: ${ip:-unknown}"
+
 for ((i = 1; i <= attempts; i++)); do
   if result=$(curl --silent --show-error --output /dev/null --connect-timeout 10 --max-time 20 \
     --write-out 'HTTP %{http_code} in %{time_total} s' "$url" 2>&1); then
@@ -22,8 +27,6 @@ for ((i = 1; i <= attempts; i++)); do
   if ((i < attempts)); then sleep 5; fi
 done
 
-# The address helps the site's administrators to find the dropped connections in their logs
-ip=$(curl --silent --max-time 10 https://checkip.amazonaws.com || true)
 message="$url could not be reached from this runner (IP address ${ip:-unknown}, $(date -u +'%Y-%m-%d %H:%M UTC')). No test was run."
 echo "::error title=Site not reachable::$message"
 if [ -n "${GITHUB_OUTPUT:-}" ]; then echo "problem=$message" >> "$GITHUB_OUTPUT"; fi

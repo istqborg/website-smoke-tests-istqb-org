@@ -121,6 +121,8 @@ jobs:
           ENVIRONMENT: ${{ matrix.environment }}
           JOB_STATUS: ${{ job.status }}
           SITE_PROBLEM: ${{ steps.reachable.outputs.problem }}
+          # rerun-unreachable.yml re-runs a first attempt that failed only because the site was not reachable
+          RUN_ATTEMPT: ${{ github.run_attempt }}
           EVENT: ${{ github.event_name }}
           REF: ${{ github.ref_name }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

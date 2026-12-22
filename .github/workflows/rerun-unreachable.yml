@@ -1,0 +1,45 @@
+name: Re-run When the Site Is Not Reachable
+
+# Some GitHub runners cannot connect to the site under test: the step "Check that the site is reachable"
+# fails within about a minute and no test runs. A re-run gets a new runner, so a run whose only failures
+# are of that kind is re-run once automatically (scripts/rerun-unreachable.mjs). A real test failure is
+# never re-run. workflow_run only starts from this file on the default branch.
+on:
+  workflow_run:
+    workflows: [Cypress Performance Tests, Playwright Certification Pages Tests]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'ID of a completed run to check (from its URL)'
+        required: true
+      dry_run:
+        description: 'Only report the decision, do not re-run'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  actions: write # re-run failed jobs
+
+jobs:
+  rerun:
+    name: Re-run if the site was not reachable
+    # Saves a runner for the usual cases; the script checks every condition again
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.run_attempt == 1)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          sparse-checkout: scripts
+
+      - name: Re-run failed jobs if every failure was "Site not reachable"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.run_id || github.event.workflow_run.id }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '0' }}
+        run: node scripts/rerun-unreachable.mjs "$RUN_ID"

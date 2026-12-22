@@ -150,7 +150,7 @@ Sample Size         3 x       18 x       3 x        18 x
 
 ## GitHub Actions Workflow
 
-There are two workflows: `cypress.yml` (smoke and performance tests, described below) and `playwright.yml` (certification pages, see [Certification Pages Tests](#certification-pages-tests-playwright)).
+There are two test workflows: `cypress.yml` (smoke and performance tests, described below) and `playwright.yml` (certification pages, see [Certification Pages Tests](#certification-pages-tests-playwright)). A third, `rerun-unreachable.yml`, re-runs a run of either once when the site was not reachable from a runner (see [Site Not Reachable From a Runner](#site-not-reachable-from-a-runner)).
 
 ### Schedule
 
@@ -292,7 +292,9 @@ git restore .performance-history/
 ```
 
 ### Site Not Reachable From a Runner
-Before the tests both workflows check that the site answers ([`scripts/check-site-reachable.sh`](scripts/check-site-reachable.sh), three attempts, about a minute at most). "Site not reachable" means that this runner could not connect at all and no test ran; it says nothing about the pages. When other runs of the same workflow reached the site, the server or its firewall probably drops connections from some GitHub addresses: give the IP address and time from the error message to the site's administrators. "Re-run failed jobs" gets a new runner with another address.
+Before the tests both workflows check that the site answers ([`scripts/check-site-reachable.sh`](scripts/check-site-reachable.sh), three attempts, about a minute at most). "Site not reachable" means that this runner could not connect at all and no test ran; it says nothing about the pages. When other runs of the same workflow reached the site, the server or its firewall probably drops connections from some GitHub addresses: give the IP address and time from the error message to the site's administrators. Every check logs the runner's IP address, also when it succeeds, so the addresses that connect can be compared with those that do not.
+
+A re-run gets a new runner, usually with another address, so this happens automatically: when a run of either workflow fails, [`rerun-unreachable.yml`](.github/workflows/rerun-unreachable.yml) checks its jobs ([`scripts/rerun-unreachable.mjs`](scripts/rerun-unreachable.mjs)). If every failed job failed at "Check that the site is reachable", it re-runs the failed jobs once (only the first attempt is re-run, never a re-run). If any job failed for another reason, such as a failing test, nothing is re-run. Re-running failed jobs also re-runs the jobs that depend on them, so for Cypress the Performance Comparison runs again and Slack gets a second message for the same run; the Playwright message of the first attempt says that a re-run follows. If the re-run fails again, use "Re-run failed jobs" by hand. To check the decision for a past run: Actions → "Re-run When the Site Is Not Reachable" → Run workflow, with the run ID from its URL (`dry run` only reports it). Locally: `GITHUB_REPOSITORY=istqborg/website-smoke-tests-istqb-org DRY_RUN=1 node scripts/rerun-unreachable.mjs <run id>` (`ATTEMPT=1` judges the first attempt of a run that was re-run since).
 
 ### GitHub Actions Failures
 Check that the `CYPRESS_RECORD_KEY` secret is properly configured in your repository settings.
