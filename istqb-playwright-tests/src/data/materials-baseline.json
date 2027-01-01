@@ -370,69 +370,6 @@
   "titleDownloadId": "3829",
   "iconDownloadId": "3829"
  },
- "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Accreditation Guidelines v2.0": {
-  "filename": "ISTQB_CT-ATLaS_Accreditation_Guidelines_v2.0.pdf",
-  "sha256": "4a6eaa8d5d00b05a0467a4c14ecf0e37905fb17ee4c6d9c1844fb2a0e0effb16",
-  "bytes": 135175,
-  "titleDownloadId": "3544",
-  "iconDownloadId": "3544"
- },
- "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Body-of-Knowledge v2.0": {
-  "filename": "ISTQB_CT-ATLaS_Body-of-Knowledge_v2.0.pdf",
-  "sha256": "cdfdbf48430b96e35dd076c1e9687cfabaa4c844e8d09d65026a9e960e1b2b32",
-  "bytes": 2044821,
-  "titleDownloadId": "3533",
-  "iconDownloadId": "3533"
- },
- "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Hands-On-Exercise": {
-  "filename": "ISTQB_CT-ATLaS_Hands-On-Exercise.pdf",
-  "sha256": "5c78e2a78c1630bee4a9604134008fa62b4af1f47259ac3c7131422ea6b22110",
-  "bytes": 168926,
-  "titleDownloadId": "3549",
-  "iconDownloadId": "3549"
- },
- "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Release Note v2.0": {
-  "filename": "ISTQB_CT-ATLaS_Release-Note_v2.0.pdf",
-  "sha256": "b6724dd8178069781ee8815c07b366de646de04da48b5810595fcbf2eabb5824",
-  "bytes": 78247,
-  "titleDownloadId": "3545",
-  "iconDownloadId": "3545"
- },
- "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Sample Exam Answers v2.0": {
-  "filename": "ISTQB_CT-ATLaS_Sample-Exam-Answers_v2.0.pdf",
-  "sha256": "5d113a127da1b694c8c2e11d25225bf8288a701525285403c23704cdd7aa61e9",
-  "bytes": 241865,
-  "titleDownloadId": "3538",
-  "iconDownloadId": "3538"
- },
- "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Sample Exam Questions v2.0": {
-  "filename": "ISTQB_CT-ATLaS_Sample-Exam-Questions_v2.0.pdf",
-  "sha256": "88ae160f9048be0f1f024fc6cae0359ab00e7cda29427aed2e9c1bd835fd6869",
-  "bytes": 361786,
-  "titleDownloadId": "3535",
-  "iconDownloadId": "3535"
- },
- "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB CT-ATLaS Syllabus v2.0": {
-  "filename": "ISTQB_CT-ATLaS_Syllabus_v2.0.pdf",
-  "sha256": "8441dd218fe0df550673f8a52056ae145705e71b2f21568627679f3617cdcd5b",
-  "bytes": 448452,
-  "titleDownloadId": "3532",
-  "iconDownloadId": "3532"
- },
- "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB Exam Structures & Rules Tables v1.21": {
-  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
-  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
-  "bytes": 252273,
-  "titleDownloadId": "3832",
-  "iconDownloadId": "3832"
- },
- "certified-tester-agile-test-leadership-at-scale-ct-atlas :: ISTQB Exam Structures and Rules v1.2": {
-  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
-  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
-  "bytes": 113883,
-  "titleDownloadId": "3829",
-  "iconDownloadId": "3829"
- },
  "certified-tester-ai-testing-ct-ai :: ISTQB CT-AI Accreditation Guidelines v1.0": {
   "filename": "ISTQB_CT-AI_Accreditation-Guidelines_v1.0.pdf",
   "sha256": "9ab95f13809abc1ec4a8c4a608feaeace3e4d932512cda3a26673c930c275f13",
@@ -1035,55 +972,6 @@
   "titleDownloadId": "3336",
   "iconDownloadId": "3336"
  },
- "certified-tester-gambling-industry-tester-ct-gt :: Gambling Industry Tester Specialist Accreditation Guidelines v2019": {
-  "filename": "Gambling_Industry_Tester_Specialist_Accreditation_Guidelines_v2019.pdf",
-  "sha256": "4f58ef6aa7cb157df06bcca4ef75682dfa0181b87b1ad8174767b15b3b043c4b",
-  "bytes": 123579,
-  "titleDownloadId": "3641",
-  "iconDownloadId": "3641"
- },
- "certified-tester-gambling-industry-tester-ct-gt :: Gambling Industry Tester Specialist Overview v2019": {
-  "filename": "Gambling_Industry_Tester_Specialist_Overview_v2019.pdf",
-  "sha256": "28e10521375dc3ea22a58a2c90494094f73fcdab7e547eb5d60563bc4e983970",
-  "bytes": 1301114,
-  "titleDownloadId": "3639",
-  "iconDownloadId": "3639"
- },
- "certified-tester-gambling-industry-tester-ct-gt :: ISTQB CT-GT Sample Exam A Questions v1.0.1": {
-  "filename": "ISTQB_CT-GT_Sample-Exam-A-Questions_v1.0.1.pdf",
-  "sha256": "79f4a3f8fe703700ea6ffe008789b1cdfd0bb5e0e55d223c1e30e84f3a8d7895",
-  "bytes": 172035,
-  "titleDownloadId": "3633",
-  "iconDownloadId": "3633"
- },
- "certified-tester-gambling-industry-tester-ct-gt :: ISTQB CT-GT Sample Exam A- Answers v1.0.1": {
-  "filename": "ISTQB_CT-GT_Sample-Exam-A-Answers_v1.0.1.pdf",
-  "sha256": "5ef0ddee9996b8864f70b12c8329755ff38b1a3aa5e91a32b5938c3c029235aa",
-  "bytes": 201688,
-  "titleDownloadId": "3634",
-  "iconDownloadId": "3634"
- },
- "certified-tester-gambling-industry-tester-ct-gt :: ISTQB CT-GT Syllabus v1.0 2019": {
-  "filename": "ISTQB-CT-GT_Syllabus_v1.0_2019.pdf",
-  "sha256": "d9aec5ce5ccdb28fdc6fde94cc6ac352590186b67ff14e6fa4d11d631181a3fd",
-  "bytes": 1176386,
-  "titleDownloadId": "3632",
-  "iconDownloadId": "3632"
- },
- "certified-tester-gambling-industry-tester-ct-gt :: ISTQB Exam Structures & Rules Tables v1.21": {
-  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
-  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
-  "bytes": 252273,
-  "titleDownloadId": "3832",
-  "iconDownloadId": "3832"
- },
- "certified-tester-gambling-industry-tester-ct-gt :: ISTQB Exam Structures and Rules v1.2": {
-  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
-  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
-  "bytes": 113883,
-  "titleDownloadId": "3829",
-  "iconDownloadId": "3829"
- },
  "certified-tester-game-testing-ct-game :: ISTQB CT-GaMe Accreditation Guidelines v2.0": {
   "filename": "ISTQB-CT-Game-Testing-Accreditation-Guidelines-v2.0.pdf",
   "sha256": "50cdb898cc4438efe9dbfd2d554f70a626977bbd7a584fe9d133c30cb787ee68",
@@ -1209,41 +1097,6 @@
   "bytes": 113883,
   "titleDownloadId": "3553",
   "iconDownloadId": "3553"
- },
- "certified-tester-model-based-tester-ct-mbt :: ISTQB CT-MBT Syllabus v1.1": {
-  "filename": "ISTQB_CT-MBT_-_Syllabus_Version_v1.1.pdf",
-  "sha256": "5f4d9710f5677378333b3e59b05078af0a6a17aeedaa73ab3a246f83183a3b03",
-  "bytes": 619811,
-  "titleDownloadId": "3562",
-  "iconDownloadId": "3562"
- },
- "certified-tester-model-based-tester-ct-mbt :: ISTQB CT-MBT v1.1 Sample Exam A- Answers v1.2": {
-  "filename": "ISTQB_CT-MBT_v1.1_Sample-Exam-A-Answers_v1.2.pdf",
-  "sha256": "a14f3bc0de85cc84ab84077ac421d9a4e1b8c676eb3a8ffa654101957a583471",
-  "bytes": 314906,
-  "titleDownloadId": "3565",
-  "iconDownloadId": "3565"
- },
- "certified-tester-model-based-tester-ct-mbt :: ISTQB CT-MBT v1.1 Sample Exam A- Questions v1.2": {
-  "filename": "ISTQB_CT-MBT_v1.1_Sample-Exam-A-Questions_v1.2.pdf",
-  "sha256": "169d93d4d6f3b4884d8b166fa4154158b0f25e3fbc0bfc60086c36f28890811c",
-  "bytes": 486044,
-  "titleDownloadId": "3564",
-  "iconDownloadId": "3564"
- },
- "certified-tester-model-based-tester-ct-mbt :: ISTQB Exam Structures & Rules Tables v1.21": {
-  "filename": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
-  "sha256": "be64bc55e7f98757fcdc3201d9403cb15776b1b518d2af2f3d9a290f17f7257a",
-  "bytes": 252273,
-  "titleDownloadId": "3832",
-  "iconDownloadId": "3832"
- },
- "certified-tester-model-based-tester-ct-mbt :: ISTQB Exam Structures and Rules v1.2": {
-  "filename": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
-  "sha256": "caca1b3aa513e93637f20145fabfc18cc666880c522239dbcc5b3a0d0a5f80fa",
-  "bytes": 113883,
-  "titleDownloadId": "3829",
-  "iconDownloadId": "3829"
  },
  "certified-tester-performance-testing-ct-pt :: ISTQB CT-PT Sample Exam A- Answers v1.3": {
   "filename": "ISTQB_CT-PT_Sample-Exam-A-Answers_v1.3.pdf",
