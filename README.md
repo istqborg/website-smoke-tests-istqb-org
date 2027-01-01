@@ -63,7 +63,7 @@ npm run test:site-health   # site health checks only
 
 - Runs in its own workflow, [`playwright.yml`](.github/workflows/playwright.yml), see [Schedule](#schedule). `TEST_SCOPE` selects how much is checked:
   - `full` (default): everything, including a download of every document (~230 per environment).
-  - `no-documents`: every page is opened and its list of materials, the certification list and site health are checked, but nothing is downloaded (190 of the 657 production tests).
+  - `no-documents`: every page is opened and its list of materials, the certification list and site health are checked, but nothing is downloaded (175 of the 600 production tests).
   - `site-health`: only the 9 site health checks.
 - Every run except pull request runs sends a Slack summary per environment through `SLACK_WEBHOOK_URL`. It lists by name every new failure, skipped test (with the reason), known issue and flaky test, and compares the run with the previous one of the same scope on `main`: tests that changed status, disappeared or are new. A run with skipped tests is marked with a warning, because those checks did not happen.
 - Problems already reported on the site are listed in `src/data/known-issues.ts` with their GitHub issue; those tests are expected to fail, so the run is red only for new problems.

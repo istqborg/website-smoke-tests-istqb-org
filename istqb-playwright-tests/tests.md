@@ -23,10 +23,11 @@ Outputs:
 
 - **CI.** `.github/workflows/playwright.yml` runs on both sites: every evening at 18:17 UTC and after every push to `main` without downloading documents (`TEST_SCOPE=no-documents`), every Saturday at 09:17 UTC in full, in full on every pull request, and on demand: Actions › "Playwright Certification Pages Tests" › Run workflow, then choose `production`, `staging` or `both`, and `full`, `no-documents` or `site-health`. The HTML report, `results.json` and `.scan/scan.json` are kept as run artifacts for 14 days. Every run except pull request runs posts a summary to Slack (one message per environment, success or failure). It lists every new failure, skipped test (with the reason), flaky test and known issue by name, plus the differences from the previous run of the same scope on `main` (tests that changed status, disappeared or are new) (`scripts/slack-summary.mjs`). For that comparison each run keeps its `status.json` as a separate artifact for 90 days.
 - **Site not reachable.** The workflow first runs `scripts/check-site-reachable.sh`. When the runner cannot connect to the site, the run fails within about a minute without running a test, and the Slack message gives the runner's IP address. Such a run is re-run once automatically by `.github/workflows/rerun-unreachable.yml` when no job failed for another reason (see the README).
-- **Scopes.** `TEST_SCOPE` (`src/env/scope.ts`) selects what runs: `full` (default) is every test. `no-documents` opens every page but downloads no document, so it leaves out the tests that need the files (TC-02, TC-03 and TC-08): 190 tests on PROD, 191 on DEV. `site-health` runs only TC-12 to TC-20 and scans no page. Locally: `npm run test:no-documents`, `npm run test:site-health`.
+- **Scopes.** `TEST_SCOPE` (`src/env/scope.ts`) selects what runs: `full` (default) is every test. `no-documents` opens every page but downloads no document, so it leaves out the tests that need the files (TC-02, TC-03 and TC-08): 175 tests on PROD, 191 on DEV. `site-health` runs only TC-12 to TC-20 and scans no page. Locally: `npm run test:no-documents`, `npm run test:site-health`.
 - **Known site issues.** Problems on the site that are tracked in a GitHub issue are listed in `src/data/known-issues.ts`. Their tests are marked as expected to fail, so the run stays green while the issue is open and only new problems turn it red. When the site is fixed the test reports "Expected to fail, but passed": remove the entry and close the issue. A new problem: open an issue, then add an entry with the page slug, the exact test title and the issue URL.
 - **Accepting a deliberate change (baseline update).** When ISTQB publishes a new release of a document, TC-02, TC-04 or TC-05 report baseline drift. Run the page's spec for a fresh scan, then `npm run baseline:update -- --page <slug>` (add `TARGET_ENV=dev` for staging), check the git diff of `src/data/materials-baseline*.json` and commit it. Without `--page` all scanned pages are updated.
 - **A new certification page.** Add it to `src/data/certifications.ts`, add its spec file (copy any file in `tests/certifications/pages/` and change the slug), list it under `absent` in the target where it does not exist yet, and record its baseline with `npm run baseline:update`.
+- **A withdrawn certification page.** List it under `absent` in each target where the page was removed and delete its entries from that target's baseline file. When it is gone from both sites, delete it completely: from `src/data/certifications.ts`, `src/data/known-issues.ts` and `src/data/document-policies.ts`, its spec file, both baseline files and the `absent` lists.
 - **Retries.** Page tests read the scan, so they are not retried. The site health tests make live requests and get 2 retries in CI.
 
 ## Scope
@@ -41,17 +42,17 @@ The inventory in the appendix comes from `npx playwright test --list`.
 
 ## Counts
 
-Templates: 21 (TC-01 to TC-21). Concrete test cases on PROD: 657 in 39 spec files. On DEV: 662 in 39 spec files (see "Environment differences").
+Templates: 21 (TC-01 to TC-21). Concrete test cases on PROD: 600 in 36 spec files. On DEV: 662 in 39 spec files (see "Environment differences").
 
 | Template | Test cases (PROD) |
 | --- | ---: |
-| TC-01 | 36 |
-| TC-02 | 231 |
-| TC-03 | 231 |
-| TC-04 | 36 |
-| TC-05 | 36 |
-| TC-06 | 36 |
-| TC-07 | 33 |
+| TC-01 | 33 |
+| TC-02 | 210 |
+| TC-03 | 210 |
+| TC-04 | 33 |
+| TC-05 | 33 |
+| TC-06 | 33 |
+| TC-07 | 30 |
 | TC-08 | 5 |
 | TC-09 | 1 |
 | TC-10 | 1 |
@@ -80,7 +81,6 @@ Per spec file:
 | tests/certifications/pages/certified-tester-advanced-level-test-analyst.spec.ts | 21 |
 | tests/certifications/pages/certified-tester-advanced-level-test-automation-engineering-ctal-tae-v2-0.spec.ts | 17 |
 | tests/certifications/pages/certified-tester-advanced-level-test-management-ctal-tm-v3-0.spec.ts | 21 |
-| tests/certifications/pages/certified-tester-agile-test-leadership-at-scale-ct-atlas.spec.ts | 23 |
 | tests/certifications/pages/certified-tester-ai-testing-ct-ai-retiring.spec.ts | 21 |
 | tests/certifications/pages/certified-tester-ai-testing-ct-ai.spec.ts | 17 |
 | tests/certifications/pages/certified-tester-automotive-software-tester-ct-aut.spec.ts | 15 |
@@ -94,11 +94,9 @@ Per spec file:
 | tests/certifications/pages/certified-tester-finance-testing-ct-ft.spec.ts | 17 |
 | tests/certifications/pages/certified-tester-foundation-level-agile-tester-ctfl-at.spec.ts | 17 |
 | tests/certifications/pages/certified-tester-foundation-level-ctfl-v4-0.spec.ts | 31 |
-| tests/certifications/pages/certified-tester-gambling-industry-tester-ct-gt.spec.ts | 19 |
 | tests/certifications/pages/certified-tester-game-testing-ct-game-retiring.spec.ts | 18 |
 | tests/certifications/pages/certified-tester-game-testing-ct-game.spec.ts | 17 |
 | tests/certifications/pages/certified-tester-mobile-application-testing-ct-mat.spec.ts | 15 |
-| tests/certifications/pages/certified-tester-model-based-tester-ct-mbt.spec.ts | 15 |
 | tests/certifications/pages/certified-tester-performance-testing-ct-pt.spec.ts | 15 |
 | tests/certifications/pages/certified-tester-quality-in-devops-ct-qdo.spec.ts | 17 |
 | tests/certifications/pages/certified-tester-security-test-analyst.spec.ts | 19 |
@@ -125,7 +123,7 @@ Total-failure guard. If every selected page fails to load, the run aborts before
 
 Page extraction. A page counts as having the section when a heading containing "download materials" (any case) is visible. Rows are the anchors whose address contains `sdm_process_download`; an anchor with no text is an icon link and is paired with the next titled anchor; identical repeated rows are collapsed.
 
-Which pages. `src/data/certifications.ts` lists 37 pages: 34 current certifications (one of them, CTAL-TA retiring, exists only on DEV) and 3 legacy or retiring pages (CT-GaMe retiring, CT-UT v1 retiring, CT-AcT legacy URL). The target files `config/targets/prod.json` and `config/targets/dev.json` map page identifiers to site paths and list pages that do not exist on a site. On PROD, the CT-AcT current spec visits /certifications/certified-tester-acceptance-testing/ and the legacy spec visits /certifications/certified-tester-acceptance-testing-ct-act/.
+Which pages. `src/data/certifications.ts` lists 37 pages: 34 current certifications (four of them, CTAL-TA retiring, CT-ATLaS, CT-GT and CT-MBT, exist only on DEV) and 3 legacy or retiring pages (CT-GaMe retiring, CT-UT v1 retiring, CT-AcT legacy URL). The target files `config/targets/prod.json` and `config/targets/dev.json` map page identifiers to site paths and list pages that do not exist on a site. On PROD, the CT-AcT current spec visits /certifications/certified-tester-acceptance-testing/ and the legacy spec visits /certifications/certified-tester-acceptance-testing-ct-act/.
 
 ## Document content rules (used by TC-02, TC-03 and TC-08)
 
@@ -149,7 +147,7 @@ A finding that starts with "content verification needs review" is an uncertain f
 
 ### TC-01 Download Materials section is present and well-formed
 
-Test name pattern: `{page} › Download Materials section is present and well-formed`. One per page (36 on PROD).
+Test name pattern: `{page} › Download Materials section is present and well-formed`. One per page (33 on PROD).
 
 Purpose: the certification page loads and offers a "Download Materials" section with at least one document row, the precondition for every other check on that page.
 
@@ -170,7 +168,7 @@ Failure means: for a visitor, the page is down, renamed, or its materials sectio
 
 ### TC-02 {row} title link serves the promised document
 
-Test name pattern: `{page} › «{row key}» title link serves the promised document`. One per row recorded in the baseline (231 on PROD).
+Test name pattern: `{page} › «{row key}» title link serves the promised document`. One per row recorded in the baseline (210 on PROD).
 
 Purpose: the row's title link delivers the document its label promises, and it is still the document the baseline recorded. Protects visitors from downloading a wrong, broken or silently replaced file.
 
@@ -198,7 +196,7 @@ Failure means: a visitor who clicks the title may get an error, a file of anothe
 
 ### TC-03 {row} icon link serves the same document
 
-Test name pattern: `{page} › «{row key}» icon link serves the same document`. One per baseline row (231 on PROD).
+Test name pattern: `{page} › «{row key}» icon link serves the same document`. One per baseline row (210 on PROD).
 
 Purpose: the textless download icon of the row serves the same document as the title link. A forgotten icon id after a release serves the old file or an error.
 
@@ -225,7 +223,7 @@ Failure means: a visitor who clicks the icon instead of the title gets a differe
 
 ### TC-04 no unexpected materials on the page
 
-Test name pattern: `{page} › no unexpected materials on the page`. One per page (36 on PROD).
+Test name pattern: `{page} › no unexpected materials on the page`. One per page (33 on PROD).
 
 Purpose: the page offers no document that the baseline does not know.
 
@@ -239,7 +237,7 @@ Failure means: a new document was added to the page, usually a new release. The 
 
 ### TC-05 no materials vanished from the page
 
-Test name pattern: `{page} › no materials vanished from the page`. One per page (36).
+Test name pattern: `{page} › no materials vanished from the page`. One per page (33).
 
 Purpose: every document the baseline records is still offered.
 
@@ -253,7 +251,7 @@ Failure means: a document was removed from the page, or its label changed in wor
 
 ### TC-06 no two material rows share a download target
 
-Test name pattern: `{page} › no two material rows share a download target`. One per page (36).
+Test name pattern: `{page} › no two material rows share a download target`. One per page (33).
 
 Purpose: two different rows must not point at one download. If they do, they are cross-linked and at most one can serve its promised document, so the other document is unreachable from the page. This check does not read the baseline.
 
@@ -267,7 +265,7 @@ Failure means: the page links two rows to one document, so visitors get the same
 
 ### TC-07 page offers Accreditation Guidelines
 
-Test name pattern: `{page} › page offers Accreditation Guidelines`. One per current certification page (33 on PROD); not generated for the three legacy or retiring pages.
+Test name pattern: `{page} › page offers Accreditation Guidelines`. One per current certification page (30 on PROD); not generated for the three legacy or retiring pages.
 
 Purpose: every current certification page offers its Accreditation Guidelines, so training providers find the rules their course is accredited against.
 
@@ -391,7 +389,7 @@ Steps: GET the home page; find the first theme CSS file (under /wp-content/theme
 
 ## Environment differences (PROD and DEV)
 
-The tests are the same for both sites; `TARGET_ENV` (prod by default, or dev) selects the site and the baseline file (`config/targets/prod.json`, `config/targets/dev.json`). A DEV run (`npm run test:dev`, https://staging.istqbdev.cloud) executes 662 tests in 39 files, 5 more than PROD. The page "CTAL-TA Test Analyst (retiring)" (19 cases) exists only on DEV and is listed under `absent` in `config/targets/prod.json`. The other difference is that the legacy page "CT-AcT Acceptance Testing (legacy URL)" (spec `tests/certifications/pages/certified-tester-acceptance-testing.spec.ts`, 14 cases: TC-01, TC-04, TC-05, TC-06 and 10 row link tests for 5 rows; no TC-07 because it is a legacy page) does not exist on DEV (it is listed under `absent` in `config/targets/dev.json`), so its tests are not generated at all (not skipped). On DEV the CT-AcT current spec visits /certifications/certified-tester-acceptance-testing/, as on PROD. Everything else has the same test names; the DEV baseline (`src/data/materials-baseline.dev.json`) may hold different file names, hashes and sizes, and the coverage and site health tests judge the DEV site's own index, sitemap and endpoints.
+The tests are the same for both sites; `TARGET_ENV` (prod by default, or dev) selects the site and the baseline file (`config/targets/prod.json`, `config/targets/dev.json`). A DEV run (`npm run test:dev`, https://staging.istqbdev.cloud) executes 662 tests in 39 files, 62 more than PROD. Four pages exist only on DEV and are listed under `absent` in `config/targets/prod.json`: "CTAL-TA Test Analyst (retiring)" (19 cases), and CT-ATLaS (23 cases), CT-GT (19 cases) and CT-MBT (15 cases), which were withdrawn from the portfolio and removed from PROD. The other difference is that the legacy page "CT-AcT Acceptance Testing (legacy URL)" (spec `tests/certifications/pages/certified-tester-acceptance-testing.spec.ts`, 14 cases: TC-01, TC-04, TC-05, TC-06 and 10 row link tests for 5 rows; no TC-07 because it is a legacy page) does not exist on DEV (it is listed under `absent` in `config/targets/dev.json`), so its tests are not generated at all (not skipped). On DEV the CT-AcT current spec visits /certifications/certified-tester-acceptance-testing/, as on PROD. Everything else has the same test names; the DEV baseline (`src/data/materials-baseline.dev.json`) may hold different file names, hashes and sizes, and the coverage and site health tests judge the DEV site's own index, sitemap and endpoints.
 
 ## Appendix: complete list of concrete test cases (PROD)
 
@@ -590,34 +588,6 @@ Describe block: CTAL-TM v3.0 Test Management
 - TC-05: CTAL-TM v3.0 Test Management › no materials vanished from the page
 - TC-06: CTAL-TM v3.0 Test Management › no two material rows share a download target
 - TC-07: CTAL-TM v3.0 Test Management › page offers Accreditation Guidelines
-
-### certifications/pages/certified-tester-agile-test-leadership-at-scale-ct-atlas.spec.ts
-
-Describe block: CT-ATLaS Agile Test Leadership at Scale
-
-- TC-01: CT-ATLaS Agile Test Leadership at Scale › Download Materials section is present and well-formed
-- TC-02: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Accreditation Guidelines» title link serves the promised document
-- TC-03: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Accreditation Guidelines» icon link serves the same document
-- TC-02: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Body-of-Knowledge» title link serves the promised document
-- TC-03: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Body-of-Knowledge» icon link serves the same document
-- TC-02: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Hands-On-Exercise» title link serves the promised document
-- TC-03: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Hands-On-Exercise» icon link serves the same document
-- TC-02: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Release Note» title link serves the promised document
-- TC-03: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Release Note» icon link serves the same document
-- TC-02: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Sample Exam Answers» title link serves the promised document
-- TC-03: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Sample Exam Answers» icon link serves the same document
-- TC-02: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Sample Exam Questions» title link serves the promised document
-- TC-03: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Sample Exam Questions» icon link serves the same document
-- TC-02: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Syllabus» title link serves the promised document
-- TC-03: CT-ATLaS Agile Test Leadership at Scale › «ISTQB CT-ATLaS Syllabus» icon link serves the same document
-- TC-02: CT-ATLaS Agile Test Leadership at Scale › «ISTQB Exam Structures & Rules Tables» title link serves the promised document
-- TC-03: CT-ATLaS Agile Test Leadership at Scale › «ISTQB Exam Structures & Rules Tables» icon link serves the same document
-- TC-02: CT-ATLaS Agile Test Leadership at Scale › «ISTQB Exam Structures and Rules» title link serves the promised document
-- TC-03: CT-ATLaS Agile Test Leadership at Scale › «ISTQB Exam Structures and Rules» icon link serves the same document
-- TC-04: CT-ATLaS Agile Test Leadership at Scale › no unexpected materials on the page
-- TC-05: CT-ATLaS Agile Test Leadership at Scale › no materials vanished from the page
-- TC-06: CT-ATLaS Agile Test Leadership at Scale › no two material rows share a download target
-- TC-07: CT-ATLaS Agile Test Leadership at Scale › page offers Accreditation Guidelines
 
 ### certifications/pages/certified-tester-ai-testing-ct-ai-retiring.spec.ts
 
@@ -921,30 +891,6 @@ Describe block: CTFL v4.0 Foundation Level
 - TC-06: CTFL v4.0 Foundation Level › no two material rows share a download target
 - TC-07: CTFL v4.0 Foundation Level › page offers Accreditation Guidelines
 
-### certifications/pages/certified-tester-gambling-industry-tester-ct-gt.spec.ts
-
-Describe block: CT-GT Gambling Industry Tester
-
-- TC-01: CT-GT Gambling Industry Tester › Download Materials section is present and well-formed
-- TC-02: CT-GT Gambling Industry Tester › «Gambling Industry Tester Specialist Accreditation Guidelines» title link serves the promised document
-- TC-03: CT-GT Gambling Industry Tester › «Gambling Industry Tester Specialist Accreditation Guidelines» icon link serves the same document
-- TC-02: CT-GT Gambling Industry Tester › «Gambling Industry Tester Specialist Overview» title link serves the promised document
-- TC-03: CT-GT Gambling Industry Tester › «Gambling Industry Tester Specialist Overview» icon link serves the same document
-- TC-02: CT-GT Gambling Industry Tester › «ISTQB CT-GT Sample Exam A Questions» title link serves the promised document
-- TC-03: CT-GT Gambling Industry Tester › «ISTQB CT-GT Sample Exam A Questions» icon link serves the same document
-- TC-02: CT-GT Gambling Industry Tester › «ISTQB CT-GT Sample Exam A- Answers» title link serves the promised document
-- TC-03: CT-GT Gambling Industry Tester › «ISTQB CT-GT Sample Exam A- Answers» icon link serves the same document
-- TC-02: CT-GT Gambling Industry Tester › «ISTQB CT-GT Syllabus» title link serves the promised document
-- TC-03: CT-GT Gambling Industry Tester › «ISTQB CT-GT Syllabus» icon link serves the same document
-- TC-02: CT-GT Gambling Industry Tester › «ISTQB Exam Structures & Rules Tables» title link serves the promised document
-- TC-03: CT-GT Gambling Industry Tester › «ISTQB Exam Structures & Rules Tables» icon link serves the same document
-- TC-02: CT-GT Gambling Industry Tester › «ISTQB Exam Structures and Rules» title link serves the promised document
-- TC-03: CT-GT Gambling Industry Tester › «ISTQB Exam Structures and Rules» icon link serves the same document
-- TC-04: CT-GT Gambling Industry Tester › no unexpected materials on the page
-- TC-05: CT-GT Gambling Industry Tester › no materials vanished from the page
-- TC-06: CT-GT Gambling Industry Tester › no two material rows share a download target
-- TC-07: CT-GT Gambling Industry Tester › page offers Accreditation Guidelines
-
 ### certifications/pages/certified-tester-game-testing-ct-game-retiring.spec.ts
 
 Describe block: CT-GaMe Game Testing (retiring)
@@ -1009,26 +955,6 @@ Describe block: CT-MAT Mobile Application Testing
 - TC-05: CT-MAT Mobile Application Testing › no materials vanished from the page
 - TC-06: CT-MAT Mobile Application Testing › no two material rows share a download target
 - TC-07: CT-MAT Mobile Application Testing › page offers Accreditation Guidelines
-
-### certifications/pages/certified-tester-model-based-tester-ct-mbt.spec.ts
-
-Describe block: CT-MBT Model-Based Tester
-
-- TC-01: CT-MBT Model-Based Tester › Download Materials section is present and well-formed
-- TC-02: CT-MBT Model-Based Tester › «ISTQB CT-MBT Sample Exam A- Answers» title link serves the promised document
-- TC-03: CT-MBT Model-Based Tester › «ISTQB CT-MBT Sample Exam A- Answers» icon link serves the same document
-- TC-02: CT-MBT Model-Based Tester › «ISTQB CT-MBT Sample Exam A- Questions» title link serves the promised document
-- TC-03: CT-MBT Model-Based Tester › «ISTQB CT-MBT Sample Exam A- Questions» icon link serves the same document
-- TC-02: CT-MBT Model-Based Tester › «ISTQB CT-MBT Syllabus» title link serves the promised document
-- TC-03: CT-MBT Model-Based Tester › «ISTQB CT-MBT Syllabus» icon link serves the same document
-- TC-02: CT-MBT Model-Based Tester › «ISTQB Exam Structures & Rules Tables» title link serves the promised document
-- TC-03: CT-MBT Model-Based Tester › «ISTQB Exam Structures & Rules Tables» icon link serves the same document
-- TC-02: CT-MBT Model-Based Tester › «ISTQB Exam Structures and Rules» title link serves the promised document
-- TC-03: CT-MBT Model-Based Tester › «ISTQB Exam Structures and Rules» icon link serves the same document
-- TC-04: CT-MBT Model-Based Tester › no unexpected materials on the page
-- TC-05: CT-MBT Model-Based Tester › no materials vanished from the page
-- TC-06: CT-MBT Model-Based Tester › no two material rows share a download target
-- TC-07: CT-MBT Model-Based Tester › page offers Accreditation Guidelines
 
 ### certifications/pages/certified-tester-performance-testing-ct-pt.spec.ts
 

@@ -6,6 +6,9 @@
     "certified-tester-acceptance-testing": "certified-tester-acceptance-testing-ct-act"
   },
   "absent": [
-    "certified-tester-advanced-level-test-analyst-retiring"
+    "certified-tester-advanced-level-test-analyst-retiring",
+    "certified-tester-agile-test-leadership-at-scale-ct-atlas",
+    "certified-tester-gambling-industry-tester-ct-gt",
+    "certified-tester-model-based-tester-ct-mbt"
   ]
 }
